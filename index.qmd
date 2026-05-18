@@ -1,0 +1,35 @@
+---
+title: "¿Consumir o invertir?"
+image: imagenes/indicemoneda.png
+about:
+  template: jolla      
+  image-width: 16em
+  image-shape: round
+  links:
+    - icon: envelope
+      text: e-mail
+      url: "mailto:rakhta@alumni.uv.es"  
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/rayan-tafar
+    - icon: github
+      text: Github
+      href: https://github.com/rayanakhnati2  
+code-tools: false
+---
+
+Hola, soy Rayan Akhnati Tafar.
+
+Esta web sirve para presentar el trabajo final individual para la asignatura "Programación y manejo de datos en la era Del Big Data", optativa de GECO en la Facultad de Economía de la Universitat de València.
+
+La web de la asignatura está [aquí](https://perezp44.github.io/intro-ds-25-26-web/){target="_blank"} y los trabajos de mis compañeros de curso puedes verlos [aquí](https://perezp44.github.io/intro-ds-25-26-web/05-trabajos-estudiantes.html){target="_blank"}.
+
+---
+
+Mi trabajo lleva por título: **"¿Consumir o invertir? Indicadores de pre-recesión económica"**.
+
+El objetivo es el análisis de la **'Economía de la Evasión'**. Este estudio se centra en demostrar cómo, ante la imposibilidad de acceder a activos de largo plazo como la vivienda, el capital de los agentes económicos se desplaza hacia el consumo de estatus (Moda y Lujo) y el ocio digital.
+
+El script modela desde las herramientas de inversión que intentan proteger el capital, hasta el éxito de empresas que monetizan la falta de ahorro real de la población.
+
+El trabajo puede verse [aquí](trabajo_BigData_individual.html){target="_blank"}.

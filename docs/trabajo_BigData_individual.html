@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta name="author" content="Rayan Akhnati Tafar">
+<meta name="description" content="Un análisis de la inversión, el consumo y la pérdida de poder adquisitivo (2022-2025)">
+<title>¿Consumir o invertir? Indicadores de pre-recesión económica – Trabajo individual</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./imagenes/dinero.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-59888cbd95b5f39f2f71a509c9752db4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": true,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "Sin resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la busqueda",
+    "search-hide-matches-text": "Esconder resultados adicionales",
+    "search-more-match-text": "hay más resultados en este documento",
+    "search-more-matches-text": "más resultados en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script><style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #000080;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #000080;
+background-image: url(imagenes/2portada.jpg);
+background-size: cover;
+      }
+</style>
+<link rel="shortcut icon" href="imagenes/dinero.png">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: "Source Serif 4", "Times New Roman", Times, serif;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #1a1a1a;
+  }
+  h1, h2, h3, h4, h5, .title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./imagenes/dinero.png" alt="" class="navbar-logo"></a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Trabajo individual</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+<li class="nav-item compact">
+    <a class="nav-link" href="./index.html"> <i class="bi bi-house-door" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+<ul class="navbar-nav navbar-nav-scroll ms-auto">
+<li class="nav-item">
+    <a class="nav-link active" href="./trabajo_BigData_individual.html" aria-current="page"> 
+<span class="menu-text">Trabajo individual</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/rayanakhnati2"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:rakhta@alumni.uv.es"> <i class="bi bi-envelope" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+</div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav></header><!-- content --><header id="title-block-header" class="quarto-title-block default toc-left page-columns page-full"><div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <div class="quarto-title-block"><div><h1 class="title">¿Consumir o invertir? Indicadores de pre-recesión económica</h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Código</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Enseñar el código</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Esconder el código</a></li><li><hr class="dropdown-divider"></li><li><a id="quarto-view-source" class="dropdown-item" href="javascript:void(0)" role="button">Ver el código</a></li></ul></div></div>
+                  <div>
+        <div class="description">
+          Un análisis de la inversión, el consumo y la pérdida de poder adquisitivo (2022-2025)
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Autor</div>
+      <div class="quarto-title-meta-contents">
+               <p>Rayan Akhnati Tafar </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Fecha de Publicación</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">7 de enero de 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto"><nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">Índice</h2>
+   
+  <ul>
+<li><a href="#introduccion" id="toc-introduccion" class="nav-link active" data-scroll-target="#introduccion">INTRODUCCION</a></li>
+  <li><a href="#fuentes" id="toc-fuentes" class="nav-link" data-scroll-target="#fuentes">FUENTES</a></li>
+  <li><a href="#librerias" id="toc-librerias" class="nav-link" data-scroll-target="#librerias">LIBRERIAS</a></li>
+  <li><a href="#donde-guardamos-el-dinerocomparativa-neobancos" id="toc-donde-guardamos-el-dinerocomparativa-neobancos" class="nav-link" data-scroll-target="#donde-guardamos-el-dinerocomparativa-neobancos">¿DONDE GUARDAMOS EL DINERO(COMPARATIVA NEOBANCOS)?</a></li>
+  <li><a href="#el-dinero-vale-menos-y-los-salarios-se-mantienen-estancados." id="toc-el-dinero-vale-menos-y-los-salarios-se-mantienen-estancados." class="nav-link" data-scroll-target="#el-dinero-vale-menos-y-los-salarios-se-mantienen-estancados.">EL DINERO VALE MENOS Y LOS SALARIOS SE MANTIENEN ESTANCADOS.</a></li>
+  <li>
+<a href="#variacion-precio-activos-de-renta-variable-en-europa-y-estados-unidos." id="toc-variacion-precio-activos-de-renta-variable-en-europa-y-estados-unidos." class="nav-link" data-scroll-target="#variacion-precio-activos-de-renta-variable-en-europa-y-estados-unidos.">VARIACION PRECIO ACTIVOS DE RENTA VARIABLE EN EUROPA Y ESTADOS UNIDOS.</a>
+  <ul class="collapse">
+<li><a href="#activos-de-renta-variable-mercado-europeo" id="toc-activos-de-renta-variable-mercado-europeo" class="nav-link" data-scroll-target="#activos-de-renta-variable-mercado-europeo">ACTIVOS DE RENTA VARIABLE MERCADO EUROPEO</a></li>
+  <li>
+<a href="#activos-de-renta-variable-en-ee.uu" id="toc-activos-de-renta-variable-en-ee.uu" class="nav-link" data-scroll-target="#activos-de-renta-variable-en-ee.uu">ACTIVOS DE RENTA VARIABLE EN EE.UU</a>
+  <ul class="collapse">
+<li><a href="#inditex" id="toc-inditex" class="nav-link" data-scroll-target="#inditex">INDITEX</a></li>
+  </ul>
+</li>
+  </ul>
+</li>
+  <li>
+<a href="#otros-activos" id="toc-otros-activos" class="nav-link" data-scroll-target="#otros-activos">OTROS ACTIVOS</a>
+  <ul class="collapse">
+<li><a href="#klarna-instrumento-financiero-fintech" id="toc-klarna-instrumento-financiero-fintech" class="nav-link" data-scroll-target="#klarna-instrumento-financiero-fintech">KLARNA (INSTRUMENTO FINANCIERO “FINTECH”)</a></li>
+  <li><a href="#popmart" id="toc-popmart" class="nav-link" data-scroll-target="#popmart">POPMART</a></li>
+  <li><a href="#precio-del-oro-traducido-como-estabilidad" id="toc-precio-del-oro-traducido-como-estabilidad" class="nav-link" data-scroll-target="#precio-del-oro-traducido-como-estabilidad">PRECIO DEL ORO TRADUCIDO COMO ESTABILIDAD</a></li>
+  </ul>
+</li>
+  </ul><div class="quarto-other-links"><h2>Otros Enlaces</h2><ul><li><a href="https://perezp44.github.io/intro-ds-25-26-web/"><i class="bi bi-link-45deg"></i>Web del curso</a></li><li><a href="https://perezp44.github.io/intro-ds-25-26-web/05-trabajos-estudiantes.html"><i class="bi bi-link-45deg"></i>Trabajos de mis compañeros</a></li><li><a href="https://github.com/rayanakhnati2/trabajo_BigData_individual"><i class="bi bi-link-45deg"></i>Repo del trabajo</a></li></ul></div></nav>
+</nav><div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content"><div class="{call-note}">
+<p><em>¿Invertir para el futuro o gastar para olvidar el presente?</em></p>
+</div>
+<section id="introduccion" class="level1"><h1>INTRODUCCION</h1>
+<p>Análisis de la ‘Economía de la Evasión’. Este estudio utiliza Big Data para demostrar cómo, ante la imposibilidad de acceder a activos de largo plazo como la vivienda, el capital de los agentes económicos se desplaza hacia el consumo de estatus (Moda y Lujo) y el ocio digital. El script modela desde las herramientas de inversión que intentan proteger el capital, hasta el éxito de empresas que monetizan la falta de ahorro real de la población.</p>
+</section><section id="fuentes" class="level1"><h1>FUENTES</h1>
+<p>Las bases de datos utilizadas han sido:</p>
+<ul>
+<li><p><strong>Financieros</strong>: <a href="https://business-science.github.io/tidyquant/">Tidyquant</a> (<a href="https://finance.yahoo.com">Yahoo Finance</a>)</p></li>
+<li><p><strong>Macroeconómicos</strong>: <a href="https://ec.europa.eu/eurostat/web/main/data/database">Eurostat API</a></p></li>
+<li><p><strong>Fundamentales</strong>: <a href="https://stockanalysis.com/">StockAnalysis</a> / Manual Data</p></li>
+</ul></section><section id="librerias" class="level1"><h1>LIBRERIAS</h1>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1"></a><span class="fu">library</span>(eurostat)</span>
+<span id="cb1-2"><a href="#cb1-2"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb1-3"><a href="#cb1-3"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-4"><a href="#cb1-4"></a><span class="fu">library</span>(shiny)</span>
+<span id="cb1-5"><a href="#cb1-5"></a><span class="fu">library</span>(plotly)</span>
+<span id="cb1-6"><a href="#cb1-6"></a><span class="fu">library</span>(tidyquant)</span>
+<span id="cb1-7"><a href="#cb1-7"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb1-8"><a href="#cb1-8"></a><span class="fu">library</span>(quantmod)</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+</section><section id="donde-guardamos-el-dinerocomparativa-neobancos" class="level1"><h1>¿DONDE GUARDAMOS EL DINERO(COMPARATIVA NEOBANCOS)?</h1>
+<p>La primera fase del análisis compara las tres infraestructuras financieras líderes en España: <em>Trade Republic</em>, <em>Revolut</em> y <em>MyInvestor</em>. Mediante una simulación de 1.000€ a 5 años con una rentabilidad base del 8%, el script evalúa cómo las diferentes estructuras de costes (comisiones fijas vs.&nbsp;variables vs.&nbsp;gastos de gestión interna) impactan en el interés compuesto. Este modelo sirve como punto de partida para entender si las herramientas actuales de ahorro son suficientes para compensar el estancamiento salarial que analizaremos a continuación</p>
+<p>La retabilidad base es de un 8% por que es la demostrada por el mercado,se podria decir que es una media ni muy pesimista ni optimista.</p>
+<p><em>1.Trade Republic</em>: La Eficiencia de la Escala</p>
+<p>En el Script: Se define por su comisión plana de 1€.</p>
+<p>Representa la eliminación de barreras de entrada. Su modelo permite que incluso pequeñas compras de activos (como las que analizamos en la sección de consumo) sean matemáticamente viables sin que las comisiones devoren el capital inicial.</p>
+<p><em>2.Revolut</em>: El Ecosistema de la Inmediatez</p>
+<p>En el Script: Se modela con una comisión variable (0.25%).</p>
+<p>Es el puente entre el gasto diario y la inversión. Refleja al usuario que gestiona su estilo de vida (viajes, divisas, suscripciones) y su cartera de acciones en un mismo lugar. Es el facilitador del consumo por excelencia.</p>
+<p><em>3.Myinvesor</em>:El Refugio de la Gestión Pasiva El especialista en fondos indexados.</p>
+<p>Se destaca por su comisión de compra de 0€ pero con un enfoque en el TER (Total Expense Ratio) anual de los fondos.</p>
+<p>Representa al inversor consciente de la psicología del mercado que busca replicar índices globales (como el S&amp;P 500) para protegerse de la pérdida de poder adquisitivo a largo plazo.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1"></a></span>
+<span id="cb2-2"><a href="#cb2-2"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb2-3"><a href="#cb2-3"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb2-4"><a href="#cb2-4"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb2-5"><a href="#cb2-5"></a></span>
+<span id="cb2-6"><a href="#cb2-6"></a><span class="co"># -----------------------------</span></span>
+<span id="cb2-7"><a href="#cb2-7"></a></span>
+<span id="cb2-8"><a href="#cb2-8"></a>capital_inicial <span class="ot">&lt;-</span> <span class="dv">1000</span></span>
+<span id="cb2-9"><a href="#cb2-9"></a>anios <span class="ot">&lt;-</span> <span class="dv">5</span></span>
+<span id="cb2-10"><a href="#cb2-10"></a>meses <span class="ot">&lt;-</span> anios <span class="sc">*</span> <span class="dv">12</span></span>
+<span id="cb2-11"><a href="#cb2-11"></a>r_anual <span class="ot">&lt;-</span> <span class="fl">0.08</span>  </span>
+<span id="cb2-12"><a href="#cb2-12"></a>r_mensual <span class="ot">&lt;-</span> (<span class="dv">1</span> <span class="sc">+</span> r_anual)<span class="sc">^</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">12</span>) <span class="sc">-</span> <span class="dv">1</span></span>
+<span id="cb2-13"><a href="#cb2-13"></a></span>
+<span id="cb2-14"><a href="#cb2-14"></a>simulacion_5_anios <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">mes =</span> <span class="dv">0</span><span class="sc">:</span>meses) <span class="sc">%&gt;%</span></span>
+<span id="cb2-15"><a href="#cb2-15"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb2-16"><a href="#cb2-16"></a>    <span class="at">Trade_Republic =</span> (capital_inicial <span class="sc">-</span> <span class="dv">1</span>) <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> r_mensual)<span class="sc">^</span>mes,</span>
+<span id="cb2-17"><a href="#cb2-17"></a>    <span class="at">Revolut =</span> (capital_inicial <span class="sc">-</span> (capital_inicial <span class="sc">*</span> <span class="fl">0.0025</span>)) <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> r_mensual)<span class="sc">^</span>mes,</span>
+<span id="cb2-18"><a href="#cb2-18"></a>    <span class="at">MyInvestor =</span> capital_inicial <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> (r_anual <span class="sc">-</span> <span class="fl">0.0015</span>))<span class="sc">^</span> (mes<span class="sc">/</span><span class="dv">12</span>)</span>
+<span id="cb2-19"><a href="#cb2-19"></a>  )</span>
+<span id="cb2-20"><a href="#cb2-20"></a></span>
+<span id="cb2-21"><a href="#cb2-21"></a><span class="co"># -----------------------------</span></span>
+<span id="cb2-22"><a href="#cb2-22"></a></span>
+<span id="cb2-23"><a href="#cb2-23"></a>df_plot <span class="ot">&lt;-</span> simulacion_5_anios <span class="sc">%&gt;%</span></span>
+<span id="cb2-24"><a href="#cb2-24"></a>  <span class="fu">select</span>(mes, Trade_Republic, Revolut, MyInvestor) <span class="sc">%&gt;%</span></span>
+<span id="cb2-25"><a href="#cb2-25"></a>  <span class="fu">pivot_longer</span>(<span class="at">cols =</span> <span class="sc">-</span>mes, <span class="at">names_to =</span> <span class="st">"Banco"</span>, <span class="at">values_to =</span> <span class="st">"Capital"</span>)</span>
+<span id="cb2-26"><a href="#cb2-26"></a></span>
+<span id="cb2-27"><a href="#cb2-27"></a><span class="co"># -----------------------------</span></span>
+<span id="cb2-28"><a href="#cb2-28"></a><span class="co"># </span></span>
+<span id="cb2-29"><a href="#cb2-29"></a><span class="co"># -----------------------------</span></span>
+<span id="cb2-30"><a href="#cb2-30"></a>grafico <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(df_plot, <span class="fu">aes</span>(<span class="at">x =</span> mes, <span class="at">y =</span> Capital, <span class="at">color =</span> Banco)) <span class="sc">+</span></span>
+<span id="cb2-31"><a href="#cb2-31"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb2-32"><a href="#cb2-32"></a>  <span class="fu">labs</span>(</span>
+<span id="cb2-33"><a href="#cb2-33"></a>    <span class="at">title =</span> <span class="st">"Evolución de 1.000€ a 5 años (Rentabilidad 8%)"</span>,</span>
+<span id="cb2-34"><a href="#cb2-34"></a>    <span class="at">subtitle =</span> <span class="st">"Comparativa de comisiones en inversión"</span>,</span>
+<span id="cb2-35"><a href="#cb2-35"></a>    <span class="at">x =</span> <span class="st">"Meses"</span>,</span>
+<span id="cb2-36"><a href="#cb2-36"></a>    <span class="at">y =</span> <span class="st">"Capital (€)"</span></span>
+<span id="cb2-37"><a href="#cb2-37"></a>  ) <span class="sc">+</span></span>
+<span id="cb2-38"><a href="#cb2-38"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">14</span>) <span class="sc">+</span></span>
+<span id="cb2-39"><a href="#cb2-39"></a>  <span class="fu">scale_color_brewer</span>(<span class="at">palette =</span> <span class="st">"Set1"</span>)</span>
+<span id="cb2-40"><a href="#cb2-40"></a></span>
+<span id="cb2-41"><a href="#cb2-41"></a><span class="fu">print</span>(grafico)</span>
+<span id="cb2-42"><a href="#cb2-42"></a></span>
+<span id="cb2-43"><a href="#cb2-43"></a><span class="co"># -----------------------------</span></span>
+<span id="cb2-44"><a href="#cb2-44"></a></span>
+<span id="cb2-45"><a href="#cb2-45"></a>resumen <span class="ot">&lt;-</span> simulacion_5_anios <span class="sc">%&gt;%</span></span>
+<span id="cb2-46"><a href="#cb2-46"></a>  <span class="fu">filter</span>(mes <span class="sc">==</span> <span class="fu">max</span>(mes)) <span class="sc">%&gt;%</span></span>
+<span id="cb2-47"><a href="#cb2-47"></a>  <span class="fu">select</span>(<span class="sc">-</span>mes)</span>
+<span id="cb2-48"><a href="#cb2-48"></a></span>
+<span id="cb2-49"><a href="#cb2-49"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(resumen, <span class="at">caption =</span> <span class="st">"Valor final de la inversión a 5 años"</span>)</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Valor final de la inversión a 5 años</caption>
+<thead><tr class="header">
+<th style="text-align: right;">Trade_Republic</th>
+<th style="text-align: right;">Revolut</th>
+<th style="text-align: right;">MyInvestor</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td style="text-align: right;">1467.859</td>
+<td style="text-align: right;">1465.655</td>
+<td style="text-align: right;">1459.153</td>
+</tr></tbody>
+</table>
+</div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section><section id="el-dinero-vale-menos-y-los-salarios-se-mantienen-estancados." class="level1"><h1>EL DINERO VALE MENOS Y LOS SALARIOS SE MANTIENEN ESTANCADOS.</h1>
+<p>El gráfico resultante muestra una tendencia de crecimiento débil y discontinuo del coste laboral, especialmente si se considera el largo horizonte temporal analizado. A pesar de episodios puntuales de aumento, el salario real presenta un comportamiento claramente estancado, lo que ayuda a explicar la pérdida de poder adquisitivo de los hogares europeos. Este fenómeno contrasta con el encarecimiento sostenido de bienes esenciales y activos financieros, y actúa como uno de los factores estructurales que empujan a los individuos hacia el consumo inmediato, el endeudamiento o la búsqueda de rentabilidad financiera como vía alternativa de preservación del bienestar económico.</p>
+<p>En conjunto, este análisis refuerza la idea de que el estancamiento salarial es un elemento clave para comprender los cambios en los patrones de consumo, inversión y riesgo asumido por los hogares en el contexto económico europeo actual.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1"></a>datos_salarios <span class="ot">&lt;-</span> <span class="fu">get_eurostat</span>(<span class="st">"lc_lci_lev"</span>, <span class="at">time_format =</span> <span class="st">"num"</span>)</span>
+<span id="cb3-2"><a href="#cb3-2"></a><span class="co">#&gt; </span></span>
+<span id="cb3-3"><a href="#cb3-3"></a>indexed <span class="dv">0</span>B <span class="cf">in</span>  <span class="dv">0</span>s, <span class="dv">0</span>B<span class="sc">/</span>s</span>
+<span id="cb3-4"><a href="#cb3-4"></a>indexed <span class="fl">655.36</span>kB <span class="cf">in</span>  <span class="dv">0</span>s, <span class="fl">1.72</span>MB<span class="sc">/</span>s</span>
+<span id="cb3-5"><a href="#cb3-5"></a>indexed <span class="fl">786.43</span>kB <span class="cf">in</span>  <span class="dv">1</span>s, <span class="fl">1.46</span>MB<span class="sc">/</span>s</span>
+<span id="cb3-6"><a href="#cb3-6"></a>indexed <span class="fl">851.89</span>kB <span class="cf">in</span>  <span class="dv">1</span>s, <span class="fl">1.47</span>MB<span class="sc">/</span>s</span>
+<span id="cb3-7"><a href="#cb3-7"></a>                                                                              </span>
+<span id="cb3-8"><a href="#cb3-8"></a>indexed <span class="fl">2.15</span>GB <span class="cf">in</span>  <span class="dv">1</span>s, <span class="fl">2.15</span>GB<span class="sc">/</span>s</span>
+<span id="cb3-9"><a href="#cb3-9"></a>                                                                              </span>
+<span id="cb3-10"><a href="#cb3-10"></a></span>
+<span id="cb3-11"><a href="#cb3-11"></a></span>
+<span id="cb3-12"><a href="#cb3-12"></a>datos_salarios_limpio <span class="ot">&lt;-</span> datos_salarios <span class="sc">%&gt;%</span></span>
+<span id="cb3-13"><a href="#cb3-13"></a>  <span class="fu">select</span>(geo, TIME_PERIOD, values) <span class="sc">%&gt;%</span></span>
+<span id="cb3-14"><a href="#cb3-14"></a>  <span class="fu">filter</span>(TIME_PERIOD <span class="sc">&gt;=</span> <span class="dv">2005</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb3-15"><a href="#cb3-15"></a>  <span class="fu">group_by</span>(geo, TIME_PERIOD) <span class="sc">%&gt;%</span></span>
+<span id="cb3-16"><a href="#cb3-16"></a>  <span class="fu">summarise</span>(<span class="at">salario_index =</span> <span class="fu">mean</span>(values, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb3-17"><a href="#cb3-17"></a><span class="co">#Europa agregada euro y no euro moneda</span></span>
+<span id="cb3-18"><a href="#cb3-18"></a>salarios_ue <span class="ot">&lt;-</span> datos_salarios_limpio <span class="sc">%&gt;%</span></span>
+<span id="cb3-19"><a href="#cb3-19"></a>  <span class="fu">filter</span>(geo <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"EU27_2020"</span>, <span class="st">"EA20"</span>)) </span>
+<span id="cb3-20"><a href="#cb3-20"></a><span class="co">#grafico salarios estancados en europa</span></span>
+<span id="cb3-21"><a href="#cb3-21"></a><span class="fu">ggplot</span>(salarios_ue, <span class="fu">aes</span>(<span class="at">x =</span> TIME_PERIOD, <span class="at">y =</span> salario_index, <span class="at">color =</span> geo)) <span class="sc">+</span></span>
+<span id="cb3-22"><a href="#cb3-22"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb3-23"><a href="#cb3-23"></a>  <span class="fu">labs</span>(</span>
+<span id="cb3-24"><a href="#cb3-24"></a>    <span class="at">title =</span> <span class="st">"Estancamiento del coste laboral en Europa"</span>,</span>
+<span id="cb3-25"><a href="#cb3-25"></a>    <span class="at">subtitle =</span> <span class="st">"Índice de coste laboral (2005–actualidad)"</span>,</span>
+<span id="cb3-26"><a href="#cb3-26"></a>    <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb3-27"><a href="#cb3-27"></a>    <span class="at">y =</span> <span class="st">"Índice (base Eurostat)"</span>,</span>
+<span id="cb3-28"><a href="#cb3-28"></a>    <span class="at">color =</span> <span class="st">"Área"</span></span>
+<span id="cb3-29"><a href="#cb3-29"></a>  ) <span class="sc">+</span></span>
+<span id="cb3-30"><a href="#cb3-30"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section><section id="variacion-precio-activos-de-renta-variable-en-europa-y-estados-unidos." class="level1"><h1>VARIACION PRECIO ACTIVOS DE RENTA VARIABLE EN EUROPA Y ESTADOS UNIDOS.</h1>
+<section id="activos-de-renta-variable-mercado-europeo" class="level2"><h2 class="anchored" data-anchor-id="activos-de-renta-variable-mercado-europeo">ACTIVOS DE RENTA VARIABLE MERCADO EUROPEO</h2>
+<p>He escogido algunas empresas cuyos bienes o servicios he usado/adquirido.</p>
+<p>Ante la imposibilidad de comprar una vivienda (ahorro a largo plazo), el usuario desvía su capital a la gratificación instantánea: estrenar ropa o viajar por ejemplo.</p>
+<p>Se seleccionaron tres empresas representativas del mercado europeo de consumo: Inditex, LVMH y Adidas. Se descargaron los precios ajustados desde 2022 hasta 2025 y se normalizaron sobre una base de 100€, para analizar la rentabilidad relativa. El gráfico resultante permite comparar la evolución de estas acciones como si se invirtieran 100€ en cada una, destacando la diferencia de crecimiento entre ellas. La línea horizontal indica el punto de partida (100€), y la paleta de colores identifica cada empresa.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1"></a>tickers_eu <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span>, <span class="st">"MC.PA"</span>, <span class="st">"ADS.DE"</span>)</span>
+<span id="cb4-2"><a href="#cb4-2"></a></span>
+<span id="cb4-3"><a href="#cb4-3"></a></span>
+<span id="cb4-4"><a href="#cb4-4"></a>datos_eu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eu,</span>
+<span id="cb4-5"><a href="#cb4-5"></a>                   <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb4-6"><a href="#cb4-6"></a>                   <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb4-7"><a href="#cb4-7"></a>                   <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb4-8"><a href="#cb4-8"></a>datos_eu</span>
+<span id="cb4-9"><a href="#cb4-9"></a><span class="co">#&gt; # A tibble: 3,057 × 8</span></span>
+<span id="cb4-10"><a href="#cb4-10"></a><span class="co">#&gt;    symbol date        open  high   low close  volume adjusted</span></span>
+<span id="cb4-11"><a href="#cb4-11"></a><span class="co">#&gt;    &lt;chr&gt;  &lt;date&gt;     &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt;   &lt;dbl&gt;    &lt;dbl&gt;</span></span>
+<span id="cb4-12"><a href="#cb4-12"></a><span class="co">#&gt;  1 ITX.MC 2022-01-03  28.6  29.1  28.5  28.7 1590145     24.3</span></span>
+<span id="cb4-13"><a href="#cb4-13"></a><span class="co">#&gt;  2 ITX.MC 2022-01-04  29.0  29.0  28.4  28.5 1933130     24.2</span></span>
+<span id="cb4-14"><a href="#cb4-14"></a><span class="co">#&gt;  3 ITX.MC 2022-01-05  28.5  28.7  28.4  28.5 1809780     24.2</span></span>
+<span id="cb4-15"><a href="#cb4-15"></a><span class="co">#&gt;  4 ITX.MC 2022-01-06  28    28.4  27.8  28.3 2829840     24.0</span></span>
+<span id="cb4-16"><a href="#cb4-16"></a><span class="co">#&gt;  5 ITX.MC 2022-01-07  28.2  28.3  27.5  27.7 2276001     23.5</span></span>
+<span id="cb4-17"><a href="#cb4-17"></a><span class="co">#&gt;  6 ITX.MC 2022-01-10  27.8  28.0  27.6  27.7 2585589     23.5</span></span>
+<span id="cb4-18"><a href="#cb4-18"></a><span class="co">#&gt;  7 ITX.MC 2022-01-11  28.0  28.2  27.9  27.9 1888616     23.7</span></span>
+<span id="cb4-19"><a href="#cb4-19"></a><span class="co">#&gt;  8 ITX.MC 2022-01-12  28.1  28.1  27.9  27.9 3272888     23.7</span></span>
+<span id="cb4-20"><a href="#cb4-20"></a><span class="co">#&gt;  9 ITX.MC 2022-01-13  27.9  28.1  27.6  27.9 2535858     23.7</span></span>
+<span id="cb4-21"><a href="#cb4-21"></a><span class="co">#&gt; 10 ITX.MC 2022-01-14  27.7  27.9  27.6  27.8 1782131     23.6</span></span>
+<span id="cb4-22"><a href="#cb4-22"></a><span class="co">#&gt; # ℹ 3,047 more rows</span></span>
+<span id="cb4-23"><a href="#cb4-23"></a></span>
+<span id="cb4-24"><a href="#cb4-24"></a>datos_norm_eu <span class="ot">&lt;-</span> datos_eu <span class="sc">%&gt;%</span></span>
+<span id="cb4-25"><a href="#cb4-25"></a>  <span class="fu">group_by</span>(symbol) <span class="sc">%&gt;%</span></span>
+<span id="cb4-26"><a href="#cb4-26"></a>  <span class="fu">mutate</span>(<span class="at">rentabilidad_100 =</span> (adjusted <span class="sc">/</span> <span class="fu">first</span>(adjusted)) <span class="sc">*</span> <span class="dv">100</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb4-27"><a href="#cb4-27"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb4-28"><a href="#cb4-28"></a></span>
+<span id="cb4-29"><a href="#cb4-29"></a></span>
+<span id="cb4-30"><a href="#cb4-30"></a>grafico <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_norm_eu, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> rentabilidad_100, <span class="at">color =</span> symbol)) <span class="sc">+</span></span>
+<span id="cb4-31"><a href="#cb4-31"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb4-32"><a href="#cb4-32"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">alpha =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb4-33"><a href="#cb4-33"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span> <span class="ot">=</span> <span class="st">"#E10051"</span>, <span class="st">"MC.PA"</span> <span class="ot">=</span> <span class="st">"yellow"</span>, <span class="st">"ADS.DE"</span> <span class="ot">=</span> <span class="st">"#000000"</span>),</span>
+<span id="cb4-34"><a href="#cb4-34"></a>                     <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Adidas (DE)"</span>, <span class="st">"Inditex (ES)"</span>, <span class="st">"LVMH (FR)"</span>)) <span class="sc">+</span></span>
+<span id="cb4-35"><a href="#cb4-35"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb4-36"><a href="#cb4-36"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Rentabilidad del Consumo Europeo (2022-2025)"</span>,</span>
+<span id="cb4-37"><a href="#cb4-37"></a>       <span class="at">subtitle =</span> <span class="st">"Base 100: Evolución de 100€ invertidos en cada activo"</span>,</span>
+<span id="cb4-38"><a href="#cb4-38"></a>       <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb4-39"><a href="#cb4-39"></a>       <span class="at">y =</span> <span class="st">"Valor de la inversión (€)"</span>,</span>
+<span id="cb4-40"><a href="#cb4-40"></a>       <span class="at">color =</span> <span class="st">"Empresa"</span>) <span class="sc">+</span></span>
+<span id="cb4-41"><a href="#cb4-41"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>))</span>
+<span id="cb4-42"><a href="#cb4-42"></a></span>
+<span id="cb4-43"><a href="#cb4-43"></a></span>
+<span id="cb4-44"><a href="#cb4-44"></a>grafico</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section><section id="activos-de-renta-variable-en-ee.uu" class="level2"><h2 class="anchored" data-anchor-id="activos-de-renta-variable-en-ee.uu">ACTIVOS DE RENTA VARIABLE EN EE.UU</h2>
+<p>Este bloque analiza la evolución de los precios de acciones de empresas de consumo y servicios digitales en EE.UU. (Amazon, Netflix y Booking) entre 2022 y 2025, expresados en euros para poder compararlos con activos europeos. La conversión de precios a euros permite observar la rentabilidad ajustada por tipo de cambio y facilita la comparación internacional. Al igual que en Europa, la variación de estos activos refleja comportamientos de consumo influenciados por la gratificación instantánea: los individuos, enfrentados a limitaciones de ahorro a largo plazo, dirigen su capital hacia bienes y servicios de consumo inmediato. La normalización a base 100€ muestra claramente cómo el consumismo, junto con la volatilidad de la divisa, impacta en la rentabilidad relativa de estas empresas, destacando la interacción entre decisiones de consumo, comportamiento financiero y mercados globales.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1"></a>tickers_eeuu <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"AMZN"</span>, <span class="st">"NFLX"</span>, <span class="st">"BKNG"</span>)</span>
+<span id="cb5-2"><a href="#cb5-2"></a></span>
+<span id="cb5-3"><a href="#cb5-3"></a>divisa <span class="ot">&lt;-</span> <span class="st">"EURUSD=X"</span></span>
+<span id="cb5-4"><a href="#cb5-4"></a>datos_eeuu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eeuu,</span>
+<span id="cb5-5"><a href="#cb5-5"></a>                   <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb5-6"><a href="#cb5-6"></a>                   <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb5-7"><a href="#cb5-7"></a>                   <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb5-8"><a href="#cb5-8"></a>datos_eeuu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eeuu, <span class="at">from =</span> <span class="st">"2022-01-01"</span>, <span class="at">to =</span> <span class="st">"2025-12-26"</span>)</span>
+<span id="cb5-9"><a href="#cb5-9"></a>datos_divisa <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(divisa, <span class="at">from =</span> <span class="st">"2022-01-01"</span>, <span class="at">to =</span> <span class="st">"2025-12-26"</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb5-10"><a href="#cb5-10"></a>  <span class="fu">select</span>(date, <span class="at">tasa_cambio =</span> adjusted)</span>
+<span id="cb5-11"><a href="#cb5-11"></a></span>
+<span id="cb5-12"><a href="#cb5-12"></a>datos_us_euro <span class="ot">&lt;-</span> datos_eeuu <span class="sc">%&gt;%</span></span>
+<span id="cb5-13"><a href="#cb5-13"></a>  <span class="fu">left_join</span>(datos_divisa, <span class="at">by =</span> <span class="st">"date"</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb5-14"><a href="#cb5-14"></a>  <span class="fu">mutate</span>(<span class="at">precio_eur =</span> adjusted <span class="sc">/</span> tasa_cambio)</span>
+<span id="cb5-15"><a href="#cb5-15"></a></span>
+<span id="cb5-16"><a href="#cb5-16"></a>datos_norm_us <span class="ot">&lt;-</span> datos_us_euro <span class="sc">%&gt;%</span></span>
+<span id="cb5-17"><a href="#cb5-17"></a>  <span class="fu">group_by</span>(symbol) <span class="sc">%&gt;%</span></span>
+<span id="cb5-18"><a href="#cb5-18"></a>  <span class="fu">mutate</span>(<span class="at">rentabilidad_100 =</span> (precio_eur <span class="sc">/</span> <span class="fu">first</span>(precio_eur)) <span class="sc">*</span> <span class="dv">100</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb5-19"><a href="#cb5-19"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb5-20"><a href="#cb5-20"></a></span>
+<span id="cb5-21"><a href="#cb5-21"></a></span>
+<span id="cb5-22"><a href="#cb5-22"></a></span>
+<span id="cb5-23"><a href="#cb5-23"></a>grafico_us <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_norm_us, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> rentabilidad_100, <span class="at">color =</span> symbol)) <span class="sc">+</span></span>
+<span id="cb5-24"><a href="#cb5-24"></a>  <span class="fu">geom_line</span>(<span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb5-25"><a href="#cb5-25"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">alpha =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb5-26"><a href="#cb5-26"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"AMZN"</span> <span class="ot">=</span> <span class="st">"#FF9900"</span>, <span class="st">"NFLX"</span> <span class="ot">=</span> <span class="st">"#E50914"</span>, <span class="st">"BKNG"</span> <span class="ot">=</span> <span class="st">"#003580"</span>),</span>
+<span id="cb5-27"><a href="#cb5-27"></a>                     <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Amazon"</span>, <span class="st">"Booking"</span>, <span class="st">"Netflix"</span>)) <span class="sc">+</span></span>
+<span id="cb5-28"><a href="#cb5-28"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb5-29"><a href="#cb5-29"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Rentabilidad del Consumo EE.UU. en Euros (2022-2025)"</span>,</span>
+<span id="cb5-30"><a href="#cb5-30"></a>       <span class="at">subtitle =</span> <span class="st">"Precios convertidos a EUR y normalizados a Base 100"</span>,</span>
+<span id="cb5-31"><a href="#cb5-31"></a>       <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb5-32"><a href="#cb5-32"></a>       <span class="at">y =</span> <span class="st">"Valor de la inversión (€)"</span>,</span>
+<span id="cb5-33"><a href="#cb5-33"></a>       <span class="at">color =</span> <span class="st">"Empresa"</span>) <span class="sc">+</span></span>
+<span id="cb5-34"><a href="#cb5-34"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>))</span>
+<span id="cb5-35"><a href="#cb5-35"></a></span>
+<span id="cb5-36"><a href="#cb5-36"></a>grafico_us</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><img src="imagenes/zara.jpg" class="img-fluid" style="width:100.0%"></p>
+<section id="inditex" class="level3"><h3 class="anchored" data-anchor-id="inditex">INDITEX</h3>
+<p>Este bloque analiza la evolución del <em>precio ajustado de las acciones de Inditex</em> (Zara) entre 2022 y 2025. Se observa un incremento notable en el valor de la acción, reflejo de la influencia de las microtendencias y el fenómeno del fast fashion. La estrategia de Inditex de adaptar rápidamente su oferta a las tendencias de moda efímeras ha impulsado el consumo frecuente y la rotación rápida de inventario, generando un aumento en la rentabilidad percibida por los inversores. Este comportamiento del mercado evidencia cómo la gratificación instantánea y la cultura del consumo acelerado se traduce directamente en el valor bursátil de la empresa, mostrando la relación entre hábitos de consumo contemporáneos y la valoración financiera de la compañía.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1"></a>ticker_inditex<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="st">"ITX.MC"</span>)</span>
+<span id="cb6-2"><a href="#cb6-2"></a>datos_inditex<span class="ot">&lt;-</span><span class="fu">tq_get</span>(ticker_inditex,</span>
+<span id="cb6-3"><a href="#cb6-3"></a>                      <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb6-4"><a href="#cb6-4"></a>                      <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb6-5"><a href="#cb6-5"></a>                      <span class="at">get =</span> <span class="st">"stock.prices"</span></span>
+<span id="cb6-6"><a href="#cb6-6"></a>)</span>
+<span id="cb6-7"><a href="#cb6-7"></a>datos_inditex</span>
+<span id="cb6-8"><a href="#cb6-8"></a><span class="co">#&gt; # A tibble: 1,020 × 8</span></span>
+<span id="cb6-9"><a href="#cb6-9"></a><span class="co">#&gt;    symbol date        open  high   low close  volume adjusted</span></span>
+<span id="cb6-10"><a href="#cb6-10"></a><span class="co">#&gt;    &lt;chr&gt;  &lt;date&gt;     &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt;   &lt;dbl&gt;    &lt;dbl&gt;</span></span>
+<span id="cb6-11"><a href="#cb6-11"></a><span class="co">#&gt;  1 ITX.MC 2022-01-03  28.6  29.1  28.5  28.7 1590145     24.3</span></span>
+<span id="cb6-12"><a href="#cb6-12"></a><span class="co">#&gt;  2 ITX.MC 2022-01-04  29.0  29.0  28.4  28.5 1933130     24.2</span></span>
+<span id="cb6-13"><a href="#cb6-13"></a><span class="co">#&gt;  3 ITX.MC 2022-01-05  28.5  28.7  28.4  28.5 1809780     24.2</span></span>
+<span id="cb6-14"><a href="#cb6-14"></a><span class="co">#&gt;  4 ITX.MC 2022-01-06  28    28.4  27.8  28.3 2829840     24.0</span></span>
+<span id="cb6-15"><a href="#cb6-15"></a><span class="co">#&gt;  5 ITX.MC 2022-01-07  28.2  28.3  27.5  27.7 2276001     23.5</span></span>
+<span id="cb6-16"><a href="#cb6-16"></a><span class="co">#&gt;  6 ITX.MC 2022-01-10  27.8  28.0  27.6  27.7 2585589     23.5</span></span>
+<span id="cb6-17"><a href="#cb6-17"></a><span class="co">#&gt;  7 ITX.MC 2022-01-11  28.0  28.2  27.9  27.9 1888616     23.7</span></span>
+<span id="cb6-18"><a href="#cb6-18"></a><span class="co">#&gt;  8 ITX.MC 2022-01-12  28.1  28.1  27.9  27.9 3272888     23.7</span></span>
+<span id="cb6-19"><a href="#cb6-19"></a><span class="co">#&gt;  9 ITX.MC 2022-01-13  27.9  28.1  27.6  27.9 2535858     23.7</span></span>
+<span id="cb6-20"><a href="#cb6-20"></a><span class="co">#&gt; 10 ITX.MC 2022-01-14  27.7  27.9  27.6  27.8 1782131     23.6</span></span>
+<span id="cb6-21"><a href="#cb6-21"></a><span class="co">#&gt; # ℹ 1,010 more rows</span></span>
+<span id="cb6-22"><a href="#cb6-22"></a></span>
+<span id="cb6-23"><a href="#cb6-23"></a></span>
+<span id="cb6-24"><a href="#cb6-24"></a></span>
+<span id="cb6-25"><a href="#cb6-25"></a></span>
+<span id="cb6-26"><a href="#cb6-26"></a>ticker_inditex <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span>)</span>
+<span id="cb6-27"><a href="#cb6-27"></a></span>
+<span id="cb6-28"><a href="#cb6-28"></a></span>
+<span id="cb6-29"><a href="#cb6-29"></a>datos_inditex <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(ticker_inditex,</span>
+<span id="cb6-30"><a href="#cb6-30"></a>                        <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb6-31"><a href="#cb6-31"></a>                        <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb6-32"><a href="#cb6-32"></a>                        <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb6-33"><a href="#cb6-33"></a></span>
+<span id="cb6-34"><a href="#cb6-34"></a>precio_inicio <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(date <span class="sc">==</span> <span class="fu">min</span>(date)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(adjusted)</span>
+<span id="cb6-35"><a href="#cb6-35"></a>fecha_inicio <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(date <span class="sc">==</span> <span class="fu">min</span>(date)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(date)</span>
+<span id="cb6-36"><a href="#cb6-36"></a></span>
+<span id="cb6-37"><a href="#cb6-37"></a>precio_maximo <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(adjusted <span class="sc">==</span> <span class="fu">max</span>(adjusted)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(adjusted)</span>
+<span id="cb6-38"><a href="#cb6-38"></a>fecha_maximo <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(adjusted <span class="sc">==</span> <span class="fu">max</span>(adjusted)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(date)</span>
+<span id="cb6-39"><a href="#cb6-39"></a></span>
+<span id="cb6-40"><a href="#cb6-40"></a></span>
+<span id="cb6-41"><a href="#cb6-41"></a>grafico_inditex <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_inditex, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> adjusted)) <span class="sc">+</span></span>
+<span id="cb6-42"><a href="#cb6-42"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"#A10051"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb6-43"><a href="#cb6-43"></a>  </span>
+<span id="cb6-44"><a href="#cb6-44"></a>  </span>
+<span id="cb6-45"><a href="#cb6-45"></a>  <span class="fu">geom_area</span>(<span class="at">fill =</span> <span class="st">"#A10051"</span>, <span class="at">alpha =</span> <span class="fl">0.2</span>) <span class="sc">+</span> </span>
+<span id="cb6-46"><a href="#cb6-46"></a>  </span>
+<span id="cb6-47"><a href="#cb6-47"></a></span>
+<span id="cb6-48"><a href="#cb6-48"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_inicio, <span class="at">y =</span> precio_inicio), <span class="at">color =</span> <span class="st">"darkgreen"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb6-49"><a href="#cb6-49"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_inicio, <span class="at">y =</span> precio_inicio, </span>
+<span id="cb6-50"><a href="#cb6-50"></a>                <span class="at">label =</span> <span class="fu">paste0</span>(<span class="st">"Inicio: "</span>, <span class="fu">round</span>(precio_inicio, <span class="dv">2</span>), <span class="st">"€"</span>)),</span>
+<span id="cb6-51"><a href="#cb6-51"></a>            <span class="at">vjust =</span> <span class="fl">1.5</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">color =</span> <span class="st">"darkgreen"</span>, <span class="at">fontface =</span> <span class="st">"bold"</span>) <span class="sc">+</span></span>
+<span id="cb6-52"><a href="#cb6-52"></a>  </span>
+<span id="cb6-53"><a href="#cb6-53"></a> </span>
+<span id="cb6-54"><a href="#cb6-54"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_maximo, <span class="at">y =</span> precio_maximo), <span class="at">color =</span> <span class="st">"darkblue"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb6-55"><a href="#cb6-55"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_maximo, <span class="at">y =</span> precio_maximo, </span>
+<span id="cb6-56"><a href="#cb6-56"></a>                <span class="at">label =</span> <span class="fu">paste0</span>(<span class="st">"Máximo: "</span>, <span class="fu">round</span>(precio_maximo, <span class="dv">2</span>), <span class="st">"€"</span>)),</span>
+<span id="cb6-57"><a href="#cb6-57"></a>            <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.5</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">color =</span> <span class="st">"darkblue"</span>, <span class="at">fontface =</span> <span class="st">"bold"</span>) <span class="sc">+</span></span>
+<span id="cb6-58"><a href="#cb6-58"></a>  </span>
+<span id="cb6-59"><a href="#cb6-59"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb6-60"><a href="#cb6-60"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Evolución del Precio Ajustado de Inditex (2022-2025)"</span>,</span>
+<span id="cb6-61"><a href="#cb6-61"></a>       <span class="at">subtitle =</span> <span class="st">"Reflejo del crecimiento del consumo de moda rápida post-COVID"</span>,</span>
+<span id="cb6-62"><a href="#cb6-62"></a>       <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb6-63"><a href="#cb6-63"></a>       <span class="at">y =</span> <span class="st">"Precio Ajustado en Euros (€)"</span>) <span class="sc">+</span></span>
+<span id="cb6-64"><a href="#cb6-64"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>)) <span class="sc">+</span></span>
+<span id="cb6-65"><a href="#cb6-65"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">face =</span> <span class="st">"bold"</span>),</span>
+<span id="cb6-66"><a href="#cb6-66"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>))</span>
+<span id="cb6-67"><a href="#cb6-67"></a></span>
+<span id="cb6-68"><a href="#cb6-68"></a></span>
+<span id="cb6-69"><a href="#cb6-69"></a>grafico_inditex</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section></section></section><section id="otros-activos" class="level1"><h1>OTROS ACTIVOS</h1>
+<section id="klarna-instrumento-financiero-fintech" class="level2"><h2 class="anchored" data-anchor-id="klarna-instrumento-financiero-fintech">KLARNA (INSTRUMENTO FINANCIERO “FINTECH”)</h2>
+<p>Este bloque analiza la evolución de Klarna como ejemplo de cómo el aumento del consumismo contemporáneo ha impulsado la aparición y expansión de fintechs especializadas en facilitar el gasto inmediato, incluso en contextos de incertidumbre económica.</p>
+<p>En primer lugar, se descargan y visualizan los precios de cierre de la acción de Klarna tras su salida a bolsa (IPO), permitiendo observar la reacción del mercado ante un modelo de negocio basado en el <em>Buy Now, Pay Later (BNPL)</em>. La cotización refleja más expectativas de crecimiento ligadas a la demanda de consumo que una consolidación financiera tradicional.</p>
+<p>En segundo lugar, se presenta la evolución del resultado neto de la empresa (net income) entre 2022 y 2025. El gráfico de barras muestra una trayectoria marcada por pérdidas recurrentes, con un breve retorno a beneficios, lo que evidencia que la valoración de Klarna no se apoya en su rentabilidad actual, sino en su capacidad para canalizar y monetizar el deseo de consumo inmediato.</p>
+<p>Este caso ejemplifica la transición desde un sistema centrado en el ahorro hacia uno orientado a la financiación del consumo como motor económico, donde la innovación financiera acompaña —y amplifica— los patrones de gratificación instantánea.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1"></a><span class="fu">getSymbols</span>(<span class="st">"KLAR"</span>, <span class="at">src =</span> <span class="st">"yahoo"</span>, <span class="at">from =</span> <span class="st">"2025-09-10"</span>)  <span class="co"># fecha de IPO</span></span>
+<span id="cb7-2"><a href="#cb7-2"></a><span class="co">#&gt; [1] "KLAR"</span></span>
+<span id="cb7-3"><a href="#cb7-3"></a></span>
+<span id="cb7-4"><a href="#cb7-4"></a><span class="co"># Ver los primeros datos</span></span>
+<span id="cb7-5"><a href="#cb7-5"></a><span class="fu">head</span>(KLAR) </span>
+<span id="cb7-6"><a href="#cb7-6"></a><span class="co">#&gt;            KLAR.Open KLAR.High KLAR.Low KLAR.Close KLAR.Volume KLAR.Adjusted</span></span>
+<span id="cb7-7"><a href="#cb7-7"></a><span class="co">#&gt; 2025-09-11     45.50     47.22    42.74      42.74    14059900         42.74</span></span>
+<span id="cb7-8"><a href="#cb7-8"></a><span class="co">#&gt; 2025-09-12     43.56     43.85    40.25      42.92    11005300         42.92</span></span>
+<span id="cb7-9"><a href="#cb7-9"></a><span class="co">#&gt; 2025-09-15     43.60     46.10    42.70      45.48     6548600         45.48</span></span>
+<span id="cb7-10"><a href="#cb7-10"></a><span class="co">#&gt; 2025-09-16     46.39     47.48    44.74      45.42     4587100         45.42</span></span>
+<span id="cb7-11"><a href="#cb7-11"></a><span class="co">#&gt; 2025-09-17     45.00     45.59    43.56      45.36     3515000         45.36</span></span>
+<span id="cb7-12"><a href="#cb7-12"></a><span class="co">#&gt; 2025-09-18     45.58     45.98    43.80      44.99     3252700         44.99</span></span>
+<span id="cb7-13"><a href="#cb7-13"></a></span>
+<span id="cb7-14"><a href="#cb7-14"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb7-15"><a href="#cb7-15"></a></span>
+<span id="cb7-16"><a href="#cb7-16"></a><span class="co"># Convertir a data.frame para ggplot</span></span>
+<span id="cb7-17"><a href="#cb7-17"></a>klarna_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb7-18"><a href="#cb7-18"></a>  <span class="at">date =</span> <span class="fu">index</span>(KLAR),</span>
+<span id="cb7-19"><a href="#cb7-19"></a>  <span class="at">close =</span> <span class="fu">as.numeric</span>(<span class="fu">Cl</span>(KLAR))</span>
+<span id="cb7-20"><a href="#cb7-20"></a>)</span>
+<span id="cb7-21"><a href="#cb7-21"></a></span>
+<span id="cb7-22"><a href="#cb7-22"></a></span>
+<span id="cb7-23"><a href="#cb7-23"></a>klarna_grafico<span class="ot">&lt;-</span><span class="fu">ggplot</span>(klarna_df, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> close)) <span class="sc">+</span></span>
+<span id="cb7-24"><a href="#cb7-24"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"pink"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb7-25"><a href="#cb7-25"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Precio de la acción KLAR (Klarna) post-IPO"</span>, <span class="at">x =</span><span class="st">"Evolución Temporal"</span> , </span>
+<span id="cb7-26"><a href="#cb7-26"></a>       <span class="at">y =</span> <span class="st">"Precio cierre ($)"</span>) <span class="sc">+</span></span>
+<span id="cb7-27"><a href="#cb7-27"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb7-28"><a href="#cb7-28"></a></span>
+<span id="cb7-29"><a href="#cb7-29"></a>klarna_grafico</span>
+<span id="cb7-30"><a href="#cb7-30"></a></span>
+<span id="cb7-31"><a href="#cb7-31"></a><span class="co">#klarna beneficios en millones de euros</span></span>
+<span id="cb7-32"><a href="#cb7-32"></a>klarna_netincome <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb7-33"><a href="#cb7-33"></a>  <span class="at">year =</span> <span class="fu">c</span>(<span class="dv">2022</span>, <span class="dv">2023</span>, <span class="dv">2024</span>, <span class="dv">2025</span>),</span>
+<span id="cb7-34"><a href="#cb7-34"></a>  <span class="at">net_income_musd =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">1038</span>, <span class="sc">-</span><span class="dv">249</span>, <span class="dv">3</span>, <span class="sc">-</span><span class="dv">224</span>)</span>
+<span id="cb7-35"><a href="#cb7-35"></a>)</span>
+<span id="cb7-36"><a href="#cb7-36"></a></span>
+<span id="cb7-37"><a href="#cb7-37"></a>klarna_netincome</span>
+<span id="cb7-38"><a href="#cb7-38"></a><span class="co">#&gt;   year net_income_musd</span></span>
+<span id="cb7-39"><a href="#cb7-39"></a><span class="co">#&gt; 1 2022           -1038</span></span>
+<span id="cb7-40"><a href="#cb7-40"></a><span class="co">#&gt; 2 2023            -249</span></span>
+<span id="cb7-41"><a href="#cb7-41"></a><span class="co">#&gt; 3 2024               3</span></span>
+<span id="cb7-42"><a href="#cb7-42"></a><span class="co">#&gt; 4 2025            -224</span></span>
+<span id="cb7-43"><a href="#cb7-43"></a><span class="co">#GRAFICO BARRAS </span></span>
+<span id="cb7-44"><a href="#cb7-44"></a></span>
+<span id="cb7-45"><a href="#cb7-45"></a>graficoKlarna<span class="ot">&lt;-</span><span class="fu">ggplot</span>(klarna_netincome, </span>
+<span id="cb7-46"><a href="#cb7-46"></a>       <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">factor</span>(year), </span>
+<span id="cb7-47"><a href="#cb7-47"></a>           <span class="at">y =</span> net_income_musd, </span>
+<span id="cb7-48"><a href="#cb7-48"></a>           <span class="at">fill =</span> net_income_musd <span class="sc">&gt;</span> <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb7-49"><a href="#cb7-49"></a>  <span class="fu">geom_col</span>() <span class="sc">+</span></span>
+<span id="cb7-50"><a href="#cb7-50"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>) <span class="sc">+</span></span>
+<span id="cb7-51"><a href="#cb7-51"></a>  <span class="fu">scale_fill_manual</span>(</span>
+<span id="cb7-52"><a href="#cb7-52"></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"TRUE"</span> <span class="ot">=</span> <span class="st">"green"</span>, <span class="st">"FALSE"</span> <span class="ot">=</span> <span class="st">"red"</span>),</span>
+<span id="cb7-53"><a href="#cb7-53"></a>    <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Pérdida"</span>, <span class="st">"Beneficio"</span>),</span>
+<span id="cb7-54"><a href="#cb7-54"></a>    <span class="at">name =</span> <span class="st">"Resultado"</span></span>
+<span id="cb7-55"><a href="#cb7-55"></a>  ) <span class="sc">+</span></span>
+<span id="cb7-56"><a href="#cb7-56"></a>  <span class="fu">labs</span>(</span>
+<span id="cb7-57"><a href="#cb7-57"></a>    <span class="at">title =</span> <span class="st">"Net Income de Klarna"</span>,</span>
+<span id="cb7-58"><a href="#cb7-58"></a>    <span class="at">subtitle =</span> <span class="st">"2022–2025 (2025 = TTM)"</span>,</span>
+<span id="cb7-59"><a href="#cb7-59"></a>    <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb7-60"><a href="#cb7-60"></a>    <span class="at">y =</span> <span class="st">"Net Income (millones USD)"</span></span>
+<span id="cb7-61"><a href="#cb7-61"></a>  ) <span class="sc">+</span></span>
+<span id="cb7-62"><a href="#cb7-62"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb7-63"><a href="#cb7-63"></a></span>
+<span id="cb7-64"><a href="#cb7-64"></a>graficoKlarna</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-7-2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><img src="imagenes/klarna.png" class="img-fluid" style="width:100.0%"></p>
+</section><section id="popmart" class="level2"><h2 class="anchored" data-anchor-id="popmart">POPMART</h2>
+<p>Este bloque analiza la evolución bursátil de <em>Pop Mart (9992.HK)</em>, una empresa cuya revalorización no puede entenderse únicamente desde variables financieras tradicionales, sino desde la transformación del consumo en un mecanismo emocional en contextos de incertidumbre económica y social.</p>
+<p>El código descarga los precios históricos de la acción desde finales de 2022 y construye una visualización de su precio de cierre a lo largo del tiempo, permitiendo observar cómo la compañía experimenta fases de recuperación tras periodos de corrección. Este comportamiento coincide con el relanzamiento de sus líneas de producto más icónicas, especialmente los Labubu, figuras coleccionables que han reactivado la demanda y el interés del mercado.</p>
+<p>En conjunto, Pop Mart ejemplifica cómo las empresas que entienden el consumismo como respuesta psicológica a la incertidumbre logran sostener su modelo de negocio y recuperar valor en bolsa, incluso en un contexto macroeconómico adverso.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1"></a><span class="fu">getSymbols</span>(<span class="st">"9992.HK"</span>, <span class="at">src =</span> <span class="st">"yahoo"</span>, <span class="at">from =</span> <span class="st">"2022-12-11"</span>, <span class="at">to =</span> <span class="fu">Sys.Date</span>())</span>
+<span id="cb8-2"><a href="#cb8-2"></a><span class="co">#&gt; [1] "9992.HK"</span></span>
+<span id="cb8-3"><a href="#cb8-3"></a></span>
+<span id="cb8-4"><a href="#cb8-4"></a><span class="fu">head</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>)</span>
+<span id="cb8-5"><a href="#cb8-5"></a><span class="co">#&gt;            9992.HK.Open 9992.HK.High 9992.HK.Low 9992.HK.Close 9992.HK.Volume</span></span>
+<span id="cb8-6"><a href="#cb8-6"></a><span class="co">#&gt; 2022-12-12        21.85        21.85       19.96         20.40       12386000</span></span>
+<span id="cb8-7"><a href="#cb8-7"></a><span class="co">#&gt; 2022-12-13        20.40        21.30       19.72         19.82        9582672</span></span>
+<span id="cb8-8"><a href="#cb8-8"></a><span class="co">#&gt; 2022-12-14        20.50        20.70       19.22         19.86        8819817</span></span>
+<span id="cb8-9"><a href="#cb8-9"></a><span class="co">#&gt; 2022-12-15        19.70        20.15       18.90         19.18        9903204</span></span>
+<span id="cb8-10"><a href="#cb8-10"></a><span class="co">#&gt; 2022-12-16        18.98        19.56       18.40         18.86       10059206</span></span>
+<span id="cb8-11"><a href="#cb8-11"></a><span class="co">#&gt; 2022-12-19        19.00        19.92       18.42         18.78        5016955</span></span>
+<span id="cb8-12"><a href="#cb8-12"></a><span class="co">#&gt;            9992.HK.Adjusted</span></span>
+<span id="cb8-13"><a href="#cb8-13"></a><span class="co">#&gt; 2022-12-12         20.02732</span></span>
+<span id="cb8-14"><a href="#cb8-14"></a><span class="co">#&gt; 2022-12-13         19.45792</span></span>
+<span id="cb8-15"><a href="#cb8-15"></a><span class="co">#&gt; 2022-12-14         19.49719</span></span>
+<span id="cb8-16"><a href="#cb8-16"></a><span class="co">#&gt; 2022-12-15         18.82961</span></span>
+<span id="cb8-17"><a href="#cb8-17"></a><span class="co">#&gt; 2022-12-16         18.51546</span></span>
+<span id="cb8-18"><a href="#cb8-18"></a><span class="co">#&gt; 2022-12-19         18.43692</span></span>
+<span id="cb8-19"><a href="#cb8-19"></a></span>
+<span id="cb8-20"><a href="#cb8-20"></a>popmart_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb8-21"><a href="#cb8-21"></a>  <span class="at">date =</span> <span class="fu">index</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>),</span>
+<span id="cb8-22"><a href="#cb8-22"></a>  <span class="at">close =</span> <span class="fu">as.numeric</span>(<span class="fu">Cl</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>))</span>
+<span id="cb8-23"><a href="#cb8-23"></a>)</span>
+<span id="cb8-24"><a href="#cb8-24"></a></span>
+<span id="cb8-25"><a href="#cb8-25"></a><span class="fu">head</span>(popmart_df)</span>
+<span id="cb8-26"><a href="#cb8-26"></a><span class="co">#&gt;         date close</span></span>
+<span id="cb8-27"><a href="#cb8-27"></a><span class="co">#&gt; 1 2022-12-12 20.40</span></span>
+<span id="cb8-28"><a href="#cb8-28"></a><span class="co">#&gt; 2 2022-12-13 19.82</span></span>
+<span id="cb8-29"><a href="#cb8-29"></a><span class="co">#&gt; 3 2022-12-14 19.86</span></span>
+<span id="cb8-30"><a href="#cb8-30"></a><span class="co">#&gt; 4 2022-12-15 19.18</span></span>
+<span id="cb8-31"><a href="#cb8-31"></a><span class="co">#&gt; 5 2022-12-16 18.86</span></span>
+<span id="cb8-32"><a href="#cb8-32"></a><span class="co">#&gt; 6 2022-12-19 18.78</span></span>
+<span id="cb8-33"><a href="#cb8-33"></a></span>
+<span id="cb8-34"><a href="#cb8-34"></a>grafico_popmart<span class="ot">&lt;-</span><span class="fu">ggplot</span>(popmart_df, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> close)) <span class="sc">+</span></span>
+<span id="cb8-35"><a href="#cb8-35"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"purple"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb8-36"><a href="#cb8-36"></a>  <span class="fu">labs</span>(</span>
+<span id="cb8-37"><a href="#cb8-37"></a>    <span class="at">title =</span> <span class="st">"Evolución del precio de la acción de Pop Mart (9992.HK)"</span>,</span>
+<span id="cb8-38"><a href="#cb8-38"></a>    <span class="at">subtitle =</span> <span class="st">"Desde salida a bolsa (diciembre 2020) hasta hoy"</span>,</span>
+<span id="cb8-39"><a href="#cb8-39"></a>    <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb8-40"><a href="#cb8-40"></a>    <span class="at">y =</span> <span class="st">"Precio de cierre (HKD)"</span></span>
+<span id="cb8-41"><a href="#cb8-41"></a>  ) <span class="sc">+</span></span>
+<span id="cb8-42"><a href="#cb8-42"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb8-43"><a href="#cb8-43"></a></span>
+<span id="cb8-44"><a href="#cb8-44"></a>grafico_popmart</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><img src="imagenes/popmart.jpg" class="img-fluid" style="width:100.0%"></p>
+</section><section id="precio-del-oro-traducido-como-estabilidad" class="level2"><h2 class="anchored" data-anchor-id="precio-del-oro-traducido-como-estabilidad">PRECIO DEL ORO TRADUCIDO COMO ESTABILIDAD</h2>
+<p>Este bloque analiza la evolución del precio del oro entre 2022 y 2025 utilizando contratos de futuros (GC=F), un activo históricamente considerado refugio de valor en contextos de elevada incertidumbre económica, inflación persistente y tensiones geopolíticas.</p>
+<p>El código descarga los precios ajustados del oro y construye una visualización temporal que permite observar una tendencia alcista sostenida, reforzada por episodios de alta volatilidad. A diferencia de los activos vinculados al consumo —como acciones de moda, plataformas digitales o fintechs— el oro no ofrece gratificación inmediata ni promesas de crecimiento narrativo: su atractivo reside precisamente en su estabilidad y preservación del poder adquisitivo.</p>
+<p>El aumento de su precio refleja un cambio de comportamiento del inversor: cuando el horizonte a largo plazo se percibe como frágil y las monedas pierden credibilidad frente a la inflación, el capital se desplaza hacia activos tangibles y escasos. El oro actúa así como una respuesta defensiva, no emocional, ante un entorno donde el riesgo sistémico se normaliza.</p>
+<p>Este fenómeno contrasta directamente con el consumismo analizado en secciones anteriores. Mientras <em>el gasto en bienes de gratificación instantánea responde a la incertidumbre</em> desde lo psicológico, <em>el oro canaliza esa misma incertidumbre desde una lógica de protección patrimonial</em>. Ambos comportamientos coexisten y son síntomas del mismo contexto: inestabilidad estructural y pérdida de confianza en el futuro.</p>
+<p>En conjunto, la revalorización del oro entre 2022 y 2025 confirma su papel como termómetro del miedo económico y como ancla de estabilidad en un sistema donde los activos financieros y el consumo se vuelven cada vez más volátiles.</p>
+<div class="cell" data-layout-align="center">
+<details class="code-fold"><summary>Código</summary><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1"></a><span class="co">#ORO Y ESTABILIDAD contratos a futuro----</span></span>
+<span id="cb9-2"><a href="#cb9-2"></a>oro_datos <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(<span class="st">"GC=F"</span>,</span>
+<span id="cb9-3"><a href="#cb9-3"></a>                    <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb9-4"><a href="#cb9-4"></a>                    <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb9-5"><a href="#cb9-5"></a>                    <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb9-6"><a href="#cb9-6"></a></span>
+<span id="cb9-7"><a href="#cb9-7"></a>grafico_oro <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(oro_datos, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> adjusted)) <span class="sc">+</span></span>
+<span id="cb9-8"><a href="#cb9-8"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"#D4AF37"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span> </span>
+<span id="cb9-9"><a href="#cb9-9"></a>  <span class="fu">geom_area</span>(<span class="at">fill =</span> <span class="st">"#D4AF37"</span>, <span class="at">alpha =</span> <span class="fl">0.1</span>) <span class="sc">+</span></span>
+<span id="cb9-10"><a href="#cb9-10"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb9-11"><a href="#cb9-11"></a>  <span class="fu">labs</span>(</span>
+<span id="cb9-12"><a href="#cb9-12"></a>    <span class="at">title =</span> <span class="st">"Evolución del Precio del Oro (2022-2025)"</span>,</span>
+<span id="cb9-13"><a href="#cb9-13"></a>    <span class="at">subtitle =</span> <span class="st">"Activo refugio ante la inflación y la inestabilidad geopolítica"</span>,</span>
+<span id="cb9-14"><a href="#cb9-14"></a>    <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb9-15"><a href="#cb9-15"></a>    <span class="at">y =</span> <span class="st">"Precio (USD por onza )"</span></span>
+<span id="cb9-16"><a href="#cb9-16"></a>  ) <span class="sc">+</span></span>
+<span id="cb9-17"><a href="#cb9-17"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">prefix =</span> <span class="st">"$"</span>))</span>
+<span id="cb9-18"><a href="#cb9-18"></a></span>
+<span id="cb9-19"><a href="#cb9-19"></a>grafico_oro</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details><div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure"><p><img src="trabajo_BigData_individual_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>En un contexto global cada vez más marcado por la incertidumbre, <em>los mercados financieros reflejan no solo variables económicas tradicionales</em>, sino también el estado emocional y las expectativas de la sociedad. La reciente escalada de tensión geopolítica protagonizada por <em>Estados Unidos y Venezuela</em> —un país con enormes reservas de petróleo— ha vuelto a poner de manifiesto <em>hasta qué punto los acontecimientos políticos pueden alterar el equilibrio económico mundial</em>. La reacción de los mercados ante este tipo de sucesos suele traducirse en volatilidad en las divisas, ajustes en los precios de la energía y una revalorización de activos considerados refugio, como el oro.</p>
+<p>Con este meme de Maduro (Presi o expresi de Venezuela) termino.</p>
+<p><img src="imagenes/mememaduro.jpg" class="img-fluid" style="width:100.0%"></p>
+
+
+<!-- -->
+
+</section></section><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reutilizar</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a></div></div></section></div></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+        for (let i=0; i<detailsSrc.length; i++) {
+          const details = detailsSrc[i].parentElement;
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Ejecutar el código</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="sourceCode" id="cb10" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb10-1"><a href="#cb10-1"></a><span class="co">---</span></span>
+<span id="cb10-2"><a href="#cb10-2"></a><span class="an">title:</span><span class="co"> "¿Consumir o invertir? Indicadores de</span></span>
+<span id="cb10-3"><a href="#cb10-3"></a><span class="co"> pre-recesión económica"</span></span>
+<span id="cb10-4"><a href="#cb10-4"></a><span class="an">description:</span><span class="co"> "Un análisis de la inversión, el consumo y la pérdida de poder adquisitivo (2022-2025)"</span></span>
+<span id="cb10-5"><a href="#cb10-5"></a><span class="an">author:</span><span class="co"> "Rayan Akhnati Tafar"</span></span>
+<span id="cb10-6"><a href="#cb10-6"></a><span class="an">date:</span><span class="co"> 01/07/2026</span></span>
+<span id="cb10-7"><a href="#cb10-7"></a></span>
+<span id="cb10-8"><a href="#cb10-8"></a><span class="an">title-block-banner:</span><span class="co"> "imagenes/2portada.jpg"</span></span>
+<span id="cb10-9"><a href="#cb10-9"></a><span class="an">title-block-banner-color:</span><span class="co"> "#000080"   </span></span>
+<span id="cb10-10"><a href="#cb10-10"></a><span class="an">title-block-banner-text-color:</span><span class="co"> "#000000"  </span></span>
+<span id="cb10-11"><a href="#cb10-11"></a></span>
+<span id="cb10-12"><a href="#cb10-12"></a><span class="an">format:</span></span>
+<span id="cb10-13"><a href="#cb10-13"></a><span class="co">  html:</span></span>
+<span id="cb10-14"><a href="#cb10-14"></a><span class="co">   theme: cosmo</span></span>
+<span id="cb10-15"><a href="#cb10-15"></a><span class="co">   toc: true</span></span>
+<span id="cb10-16"><a href="#cb10-16"></a><span class="co">   toc-location: left</span></span>
+<span id="cb10-17"><a href="#cb10-17"></a><span class="co">   code-fold: true</span></span>
+<span id="cb10-18"><a href="#cb10-18"></a><span class="co">   font-family: "Times New Roman, Georgia, serif"</span></span>
+<span id="cb10-19"><a href="#cb10-19"></a><span class="co">   heading-font-family: "Arial, Helvetica, sans-serif"</span></span>
+<span id="cb10-20"><a href="#cb10-20"></a></span>
+<span id="cb10-21"><a href="#cb10-21"></a><span class="co">---</span></span>
+<span id="cb10-22"><a href="#cb10-22"></a>::: {call-note}</span>
+<span id="cb10-23"><a href="#cb10-23"></a>*¿Invertir para el futuro o gastar para olvidar el presente?*</span>
+<span id="cb10-24"><a href="#cb10-24"></a>:::</span>
+<span id="cb10-25"><a href="#cb10-25"></a></span>
+<span id="cb10-26"><a href="#cb10-26"></a><span class="fu"># INTRODUCCION</span></span>
+<span id="cb10-27"><a href="#cb10-27"></a></span>
+<span id="cb10-28"><a href="#cb10-28"></a>Análisis de la 'Economía de la Evasión'. Este estudio utiliza Big Data para demostrar cómo, ante la imposibilidad de acceder a activos de largo plazo como la vivienda, el capital de los agentes económicos se desplaza hacia el consumo de estatus (Moda y Lujo) y el ocio digital. El script modela desde las herramientas de inversión que intentan proteger el capital, hasta el éxito de empresas que monetizan la falta de ahorro real de la población.</span>
+<span id="cb10-29"><a href="#cb10-29"></a></span>
+<span id="cb10-30"><a href="#cb10-30"></a></span>
+<span id="cb10-31"><a href="#cb10-31"></a><span class="fu"># FUENTES</span></span>
+<span id="cb10-32"><a href="#cb10-32"></a>Las bases de datos utilizadas han sido:</span>
+<span id="cb10-33"><a href="#cb10-33"></a></span>
+<span id="cb10-34"><a href="#cb10-34"></a><span class="ss">- </span>**Financieros**: <span class="co">[</span><span class="ot">Tidyquant</span><span class="co">](https://business-science.github.io/tidyquant/)</span> (<span class="co">[</span><span class="ot">Yahoo Finance</span><span class="co">](https://finance.yahoo.com)</span>)</span>
+<span id="cb10-35"><a href="#cb10-35"></a></span>
+<span id="cb10-36"><a href="#cb10-36"></a><span class="ss">- </span>**Macroeconómicos**: <span class="co">[</span><span class="ot">Eurostat API</span><span class="co">](https://ec.europa.eu/eurostat/web/main/data/database)</span></span>
+<span id="cb10-37"><a href="#cb10-37"></a></span>
+<span id="cb10-38"><a href="#cb10-38"></a><span class="ss">- </span>**Fundamentales**: <span class="co">[</span><span class="ot">StockAnalysis</span><span class="co">](https://stockanalysis.com/)</span> / Manual Data</span>
+<span id="cb10-39"><a href="#cb10-39"></a></span>
+<span id="cb10-40"><a href="#cb10-40"></a><span class="fu"># LIBRERIAS</span></span>
+<span id="cb10-43"><a href="#cb10-43"></a><span class="in">```{r}</span></span>
+<span id="cb10-44"><a href="#cb10-44"></a><span class="co">#| echo: true</span></span>
+<span id="cb10-45"><a href="#cb10-45"></a><span class="co">#| message: false</span></span>
+<span id="cb10-46"><a href="#cb10-46"></a><span class="co">#| warning: false</span></span>
+<span id="cb10-47"><a href="#cb10-47"></a><span class="fu">library</span>(eurostat)</span>
+<span id="cb10-48"><a href="#cb10-48"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb10-49"><a href="#cb10-49"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb10-50"><a href="#cb10-50"></a><span class="fu">library</span>(shiny)</span>
+<span id="cb10-51"><a href="#cb10-51"></a><span class="fu">library</span>(plotly)</span>
+<span id="cb10-52"><a href="#cb10-52"></a><span class="fu">library</span>(tidyquant)</span>
+<span id="cb10-53"><a href="#cb10-53"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb10-54"><a href="#cb10-54"></a><span class="fu">library</span>(quantmod)</span>
+<span id="cb10-55"><a href="#cb10-55"></a></span>
+<span id="cb10-56"><a href="#cb10-56"></a><span class="in">```</span></span>
+<span id="cb10-57"><a href="#cb10-57"></a></span>
+<span id="cb10-58"><a href="#cb10-58"></a><span class="fu"># ¿DONDE GUARDAMOS EL DINERO(COMPARATIVA NEOBANCOS)?</span></span>
+<span id="cb10-59"><a href="#cb10-59"></a></span>
+<span id="cb10-60"><a href="#cb10-60"></a>La primera fase del análisis compara las tres infraestructuras financieras líderes en España: *Trade Republic*, *Revolut* y *MyInvestor*. Mediante una simulación de 1.000€ a 5 años con una rentabilidad base del 8%, el script evalúa cómo las diferentes estructuras de costes (comisiones fijas vs. variables vs. gastos de gestión interna) impactan en el interés compuesto. Este modelo sirve como punto de partida para entender si las herramientas actuales de ahorro son suficientes para compensar el estancamiento salarial que analizaremos a continuación</span>
+<span id="cb10-61"><a href="#cb10-61"></a></span>
+<span id="cb10-62"><a href="#cb10-62"></a>La retabilidad base es de un 8% por que es la demostrada por el mercado,se podria decir que es una media ni muy pesimista ni optimista.</span>
+<span id="cb10-63"><a href="#cb10-63"></a></span>
+<span id="cb10-64"><a href="#cb10-64"></a>*1.Trade Republic*: La Eficiencia de la Escala</span>
+<span id="cb10-65"><a href="#cb10-65"></a></span>
+<span id="cb10-66"><a href="#cb10-66"></a>En el Script: Se define por su comisión plana de 1€.</span>
+<span id="cb10-67"><a href="#cb10-67"></a></span>
+<span id="cb10-68"><a href="#cb10-68"></a>Representa la eliminación de barreras de entrada. Su modelo permite que incluso pequeñas compras de activos (como las que analizamos en la sección de consumo) sean matemáticamente viables sin que las comisiones devoren el capital inicial.</span>
+<span id="cb10-69"><a href="#cb10-69"></a></span>
+<span id="cb10-70"><a href="#cb10-70"></a>*2.Revolut*: El Ecosistema de la Inmediatez</span>
+<span id="cb10-71"><a href="#cb10-71"></a></span>
+<span id="cb10-72"><a href="#cb10-72"></a>En el Script: Se modela con una comisión variable (0.25%).</span>
+<span id="cb10-73"><a href="#cb10-73"></a></span>
+<span id="cb10-74"><a href="#cb10-74"></a>Es el puente entre el gasto diario y la inversión. Refleja al usuario que gestiona su estilo de vida (viajes, divisas, suscripciones) y su cartera de acciones en un mismo lugar. Es el facilitador del consumo por excelencia.</span>
+<span id="cb10-75"><a href="#cb10-75"></a></span>
+<span id="cb10-76"><a href="#cb10-76"></a></span>
+<span id="cb10-77"><a href="#cb10-77"></a>*3.Myinvesor*:El Refugio de la Gestión Pasiva</span>
+<span id="cb10-78"><a href="#cb10-78"></a>El especialista en fondos indexados.</span>
+<span id="cb10-79"><a href="#cb10-79"></a></span>
+<span id="cb10-80"><a href="#cb10-80"></a>Se destaca por su comisión de compra de 0€ pero con un enfoque en el TER (Total Expense Ratio) anual de los fondos.</span>
+<span id="cb10-81"><a href="#cb10-81"></a></span>
+<span id="cb10-82"><a href="#cb10-82"></a>Representa al inversor consciente de la psicología del mercado que busca replicar índices globales (como el S&amp;P 500) para protegerse de la pérdida de poder adquisitivo a largo plazo.</span>
+<span id="cb10-83"><a href="#cb10-83"></a></span>
+<span id="cb10-84"><a href="#cb10-84"></a></span>
+<span id="cb10-85"><a href="#cb10-85"></a></span>
+<span id="cb10-86"><a href="#cb10-86"></a><span class="in">```{r, echo=TRUE, message=FALSE, warning=FALSE}</span></span>
+<span id="cb10-87"><a href="#cb10-87"></a></span>
+<span id="cb10-88"><a href="#cb10-88"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb10-89"><a href="#cb10-89"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb10-90"><a href="#cb10-90"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb10-91"><a href="#cb10-91"></a></span>
+<span id="cb10-92"><a href="#cb10-92"></a><span class="co"># -----------------------------</span></span>
+<span id="cb10-93"><a href="#cb10-93"></a></span>
+<span id="cb10-94"><a href="#cb10-94"></a>capital_inicial <span class="ot">&lt;-</span> <span class="dv">1000</span></span>
+<span id="cb10-95"><a href="#cb10-95"></a>anios <span class="ot">&lt;-</span> <span class="dv">5</span></span>
+<span id="cb10-96"><a href="#cb10-96"></a>meses <span class="ot">&lt;-</span> anios <span class="sc">*</span> <span class="dv">12</span></span>
+<span id="cb10-97"><a href="#cb10-97"></a>r_anual <span class="ot">&lt;-</span> <span class="fl">0.08</span>  </span>
+<span id="cb10-98"><a href="#cb10-98"></a>r_mensual <span class="ot">&lt;-</span> (<span class="dv">1</span> <span class="sc">+</span> r_anual)<span class="sc">^</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">12</span>) <span class="sc">-</span> <span class="dv">1</span></span>
+<span id="cb10-99"><a href="#cb10-99"></a></span>
+<span id="cb10-100"><a href="#cb10-100"></a>simulacion_5_anios <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">mes =</span> <span class="dv">0</span><span class="sc">:</span>meses) <span class="sc">%&gt;%</span></span>
+<span id="cb10-101"><a href="#cb10-101"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb10-102"><a href="#cb10-102"></a>    <span class="at">Trade_Republic =</span> (capital_inicial <span class="sc">-</span> <span class="dv">1</span>) <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> r_mensual)<span class="sc">^</span>mes,</span>
+<span id="cb10-103"><a href="#cb10-103"></a>    <span class="at">Revolut =</span> (capital_inicial <span class="sc">-</span> (capital_inicial <span class="sc">*</span> <span class="fl">0.0025</span>)) <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> r_mensual)<span class="sc">^</span>mes,</span>
+<span id="cb10-104"><a href="#cb10-104"></a>    <span class="at">MyInvestor =</span> capital_inicial <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> (r_anual <span class="sc">-</span> <span class="fl">0.0015</span>))<span class="sc">^</span> (mes<span class="sc">/</span><span class="dv">12</span>)</span>
+<span id="cb10-105"><a href="#cb10-105"></a>  )</span>
+<span id="cb10-106"><a href="#cb10-106"></a></span>
+<span id="cb10-107"><a href="#cb10-107"></a><span class="co"># -----------------------------</span></span>
+<span id="cb10-108"><a href="#cb10-108"></a></span>
+<span id="cb10-109"><a href="#cb10-109"></a>df_plot <span class="ot">&lt;-</span> simulacion_5_anios <span class="sc">%&gt;%</span></span>
+<span id="cb10-110"><a href="#cb10-110"></a>  <span class="fu">select</span>(mes, Trade_Republic, Revolut, MyInvestor) <span class="sc">%&gt;%</span></span>
+<span id="cb10-111"><a href="#cb10-111"></a>  <span class="fu">pivot_longer</span>(<span class="at">cols =</span> <span class="sc">-</span>mes, <span class="at">names_to =</span> <span class="st">"Banco"</span>, <span class="at">values_to =</span> <span class="st">"Capital"</span>)</span>
+<span id="cb10-112"><a href="#cb10-112"></a></span>
+<span id="cb10-113"><a href="#cb10-113"></a><span class="co"># -----------------------------</span></span>
+<span id="cb10-114"><a href="#cb10-114"></a><span class="co"># </span></span>
+<span id="cb10-115"><a href="#cb10-115"></a><span class="co"># -----------------------------</span></span>
+<span id="cb10-116"><a href="#cb10-116"></a>grafico <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(df_plot, <span class="fu">aes</span>(<span class="at">x =</span> mes, <span class="at">y =</span> Capital, <span class="at">color =</span> Banco)) <span class="sc">+</span></span>
+<span id="cb10-117"><a href="#cb10-117"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb10-118"><a href="#cb10-118"></a>  <span class="fu">labs</span>(</span>
+<span id="cb10-119"><a href="#cb10-119"></a>    <span class="at">title =</span> <span class="st">"Evolución de 1.000€ a 5 años (Rentabilidad 8%)"</span>,</span>
+<span id="cb10-120"><a href="#cb10-120"></a>    <span class="at">subtitle =</span> <span class="st">"Comparativa de comisiones en inversión"</span>,</span>
+<span id="cb10-121"><a href="#cb10-121"></a>    <span class="at">x =</span> <span class="st">"Meses"</span>,</span>
+<span id="cb10-122"><a href="#cb10-122"></a>    <span class="at">y =</span> <span class="st">"Capital (€)"</span></span>
+<span id="cb10-123"><a href="#cb10-123"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-124"><a href="#cb10-124"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">14</span>) <span class="sc">+</span></span>
+<span id="cb10-125"><a href="#cb10-125"></a>  <span class="fu">scale_color_brewer</span>(<span class="at">palette =</span> <span class="st">"Set1"</span>)</span>
+<span id="cb10-126"><a href="#cb10-126"></a></span>
+<span id="cb10-127"><a href="#cb10-127"></a><span class="fu">print</span>(grafico)</span>
+<span id="cb10-128"><a href="#cb10-128"></a></span>
+<span id="cb10-129"><a href="#cb10-129"></a><span class="co"># -----------------------------</span></span>
+<span id="cb10-130"><a href="#cb10-130"></a></span>
+<span id="cb10-131"><a href="#cb10-131"></a>resumen <span class="ot">&lt;-</span> simulacion_5_anios <span class="sc">%&gt;%</span></span>
+<span id="cb10-132"><a href="#cb10-132"></a>  <span class="fu">filter</span>(mes <span class="sc">==</span> <span class="fu">max</span>(mes)) <span class="sc">%&gt;%</span></span>
+<span id="cb10-133"><a href="#cb10-133"></a>  <span class="fu">select</span>(<span class="sc">-</span>mes)</span>
+<span id="cb10-134"><a href="#cb10-134"></a></span>
+<span id="cb10-135"><a href="#cb10-135"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(resumen, <span class="at">caption =</span> <span class="st">"Valor final de la inversión a 5 años"</span>)</span>
+<span id="cb10-136"><a href="#cb10-136"></a><span class="in">```</span></span>
+<span id="cb10-137"><a href="#cb10-137"></a></span>
+<span id="cb10-138"><a href="#cb10-138"></a></span>
+<span id="cb10-139"><a href="#cb10-139"></a><span class="fu"># EL DINERO VALE MENOS Y LOS SALARIOS SE MANTIENEN ESTANCADOS.</span></span>
+<span id="cb10-140"><a href="#cb10-140"></a></span>
+<span id="cb10-141"><a href="#cb10-141"></a>El gráfico resultante muestra una tendencia de crecimiento débil y discontinuo del coste laboral, especialmente si se considera el largo horizonte temporal analizado. A pesar de episodios puntuales de aumento, el salario real presenta un comportamiento claramente estancado, lo que ayuda a explicar la pérdida de poder adquisitivo de los hogares europeos. Este fenómeno contrasta con el encarecimiento sostenido de bienes esenciales y activos financieros, y actúa como uno de los factores estructurales que empujan a los individuos hacia el consumo inmediato, el endeudamiento o la búsqueda de rentabilidad financiera como vía alternativa de preservación del bienestar económico.</span>
+<span id="cb10-142"><a href="#cb10-142"></a></span>
+<span id="cb10-143"><a href="#cb10-143"></a>En conjunto, este análisis refuerza la idea de que el estancamiento salarial es un elemento clave para comprender los cambios en los patrones de consumo, inversión y riesgo asumido por los hogares en el contexto económico europeo actual.</span>
+<span id="cb10-144"><a href="#cb10-144"></a></span>
+<span id="cb10-147"><a href="#cb10-147"></a><span class="in">```{r}</span></span>
+<span id="cb10-148"><a href="#cb10-148"></a>datos_salarios <span class="ot">&lt;-</span> <span class="fu">get_eurostat</span>(<span class="st">"lc_lci_lev"</span>, <span class="at">time_format =</span> <span class="st">"num"</span>)</span>
+<span id="cb10-149"><a href="#cb10-149"></a></span>
+<span id="cb10-150"><a href="#cb10-150"></a></span>
+<span id="cb10-151"><a href="#cb10-151"></a>datos_salarios_limpio <span class="ot">&lt;-</span> datos_salarios <span class="sc">%&gt;%</span></span>
+<span id="cb10-152"><a href="#cb10-152"></a>  <span class="fu">select</span>(geo, TIME_PERIOD, values) <span class="sc">%&gt;%</span></span>
+<span id="cb10-153"><a href="#cb10-153"></a>  <span class="fu">filter</span>(TIME_PERIOD <span class="sc">&gt;=</span> <span class="dv">2005</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb10-154"><a href="#cb10-154"></a>  <span class="fu">group_by</span>(geo, TIME_PERIOD) <span class="sc">%&gt;%</span></span>
+<span id="cb10-155"><a href="#cb10-155"></a>  <span class="fu">summarise</span>(<span class="at">salario_index =</span> <span class="fu">mean</span>(values, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb10-156"><a href="#cb10-156"></a><span class="co">#Europa agregada euro y no euro moneda</span></span>
+<span id="cb10-157"><a href="#cb10-157"></a>salarios_ue <span class="ot">&lt;-</span> datos_salarios_limpio <span class="sc">%&gt;%</span></span>
+<span id="cb10-158"><a href="#cb10-158"></a>  <span class="fu">filter</span>(geo <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"EU27_2020"</span>, <span class="st">"EA20"</span>)) </span>
+<span id="cb10-159"><a href="#cb10-159"></a><span class="co">#grafico salarios estancados en europa</span></span>
+<span id="cb10-160"><a href="#cb10-160"></a><span class="fu">ggplot</span>(salarios_ue, <span class="fu">aes</span>(<span class="at">x =</span> TIME_PERIOD, <span class="at">y =</span> salario_index, <span class="at">color =</span> geo)) <span class="sc">+</span></span>
+<span id="cb10-161"><a href="#cb10-161"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb10-162"><a href="#cb10-162"></a>  <span class="fu">labs</span>(</span>
+<span id="cb10-163"><a href="#cb10-163"></a>    <span class="at">title =</span> <span class="st">"Estancamiento del coste laboral en Europa"</span>,</span>
+<span id="cb10-164"><a href="#cb10-164"></a>    <span class="at">subtitle =</span> <span class="st">"Índice de coste laboral (2005–actualidad)"</span>,</span>
+<span id="cb10-165"><a href="#cb10-165"></a>    <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb10-166"><a href="#cb10-166"></a>    <span class="at">y =</span> <span class="st">"Índice (base Eurostat)"</span>,</span>
+<span id="cb10-167"><a href="#cb10-167"></a>    <span class="at">color =</span> <span class="st">"Área"</span></span>
+<span id="cb10-168"><a href="#cb10-168"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-169"><a href="#cb10-169"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb10-170"><a href="#cb10-170"></a></span>
+<span id="cb10-171"><a href="#cb10-171"></a><span class="in">```</span></span>
+<span id="cb10-172"><a href="#cb10-172"></a></span>
+<span id="cb10-173"><a href="#cb10-173"></a></span>
+<span id="cb10-174"><a href="#cb10-174"></a><span class="fu"># VARIACION PRECIO ACTIVOS DE RENTA VARIABLE EN EUROPA Y ESTADOS UNIDOS.</span></span>
+<span id="cb10-175"><a href="#cb10-175"></a></span>
+<span id="cb10-176"><a href="#cb10-176"></a><span class="fu">## ACTIVOS  DE RENTA VARIABLE MERCADO EUROPEO</span></span>
+<span id="cb10-177"><a href="#cb10-177"></a></span>
+<span id="cb10-178"><a href="#cb10-178"></a>He escogido algunas empresas cuyos bienes o servicios he usado/adquirido.</span>
+<span id="cb10-179"><a href="#cb10-179"></a></span>
+<span id="cb10-180"><a href="#cb10-180"></a></span>
+<span id="cb10-181"><a href="#cb10-181"></a>Ante la imposibilidad de comprar una vivienda (ahorro a largo plazo), el usuario desvía su capital a la gratificación instantánea: estrenar ropa o viajar por ejemplo.</span>
+<span id="cb10-182"><a href="#cb10-182"></a></span>
+<span id="cb10-183"><a href="#cb10-183"></a>Se seleccionaron tres empresas representativas del mercado europeo de consumo: Inditex, LVMH y Adidas. Se descargaron los precios ajustados desde 2022 hasta 2025 y se normalizaron sobre una base de 100€, para analizar la rentabilidad relativa. El gráfico resultante permite comparar la evolución de estas acciones como si se invirtieran 100€ en cada una, destacando la diferencia de crecimiento entre ellas. La línea horizontal indica el punto de partida (100€), y la paleta de colores identifica cada empresa.</span>
+<span id="cb10-184"><a href="#cb10-184"></a></span>
+<span id="cb10-187"><a href="#cb10-187"></a><span class="in">```{r}</span></span>
+<span id="cb10-188"><a href="#cb10-188"></a>tickers_eu <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span>, <span class="st">"MC.PA"</span>, <span class="st">"ADS.DE"</span>)</span>
+<span id="cb10-189"><a href="#cb10-189"></a></span>
+<span id="cb10-190"><a href="#cb10-190"></a></span>
+<span id="cb10-191"><a href="#cb10-191"></a>datos_eu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eu,</span>
+<span id="cb10-192"><a href="#cb10-192"></a>                   <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb10-193"><a href="#cb10-193"></a>                   <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb10-194"><a href="#cb10-194"></a>                   <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb10-195"><a href="#cb10-195"></a>datos_eu</span>
+<span id="cb10-196"><a href="#cb10-196"></a></span>
+<span id="cb10-197"><a href="#cb10-197"></a>datos_norm_eu <span class="ot">&lt;-</span> datos_eu <span class="sc">%&gt;%</span></span>
+<span id="cb10-198"><a href="#cb10-198"></a>  <span class="fu">group_by</span>(symbol) <span class="sc">%&gt;%</span></span>
+<span id="cb10-199"><a href="#cb10-199"></a>  <span class="fu">mutate</span>(<span class="at">rentabilidad_100 =</span> (adjusted <span class="sc">/</span> <span class="fu">first</span>(adjusted)) <span class="sc">*</span> <span class="dv">100</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb10-200"><a href="#cb10-200"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb10-201"><a href="#cb10-201"></a></span>
+<span id="cb10-202"><a href="#cb10-202"></a></span>
+<span id="cb10-203"><a href="#cb10-203"></a>grafico <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_norm_eu, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> rentabilidad_100, <span class="at">color =</span> symbol)) <span class="sc">+</span></span>
+<span id="cb10-204"><a href="#cb10-204"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb10-205"><a href="#cb10-205"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">alpha =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb10-206"><a href="#cb10-206"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span> <span class="ot">=</span> <span class="st">"#E10051"</span>, <span class="st">"MC.PA"</span> <span class="ot">=</span> <span class="st">"yellow"</span>, <span class="st">"ADS.DE"</span> <span class="ot">=</span> <span class="st">"#000000"</span>),</span>
+<span id="cb10-207"><a href="#cb10-207"></a>                     <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Adidas (DE)"</span>, <span class="st">"Inditex (ES)"</span>, <span class="st">"LVMH (FR)"</span>)) <span class="sc">+</span></span>
+<span id="cb10-208"><a href="#cb10-208"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb10-209"><a href="#cb10-209"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Rentabilidad del Consumo Europeo (2022-2025)"</span>,</span>
+<span id="cb10-210"><a href="#cb10-210"></a>       <span class="at">subtitle =</span> <span class="st">"Base 100: Evolución de 100€ invertidos en cada activo"</span>,</span>
+<span id="cb10-211"><a href="#cb10-211"></a>       <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb10-212"><a href="#cb10-212"></a>       <span class="at">y =</span> <span class="st">"Valor de la inversión (€)"</span>,</span>
+<span id="cb10-213"><a href="#cb10-213"></a>       <span class="at">color =</span> <span class="st">"Empresa"</span>) <span class="sc">+</span></span>
+<span id="cb10-214"><a href="#cb10-214"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>))</span>
+<span id="cb10-215"><a href="#cb10-215"></a></span>
+<span id="cb10-216"><a href="#cb10-216"></a></span>
+<span id="cb10-217"><a href="#cb10-217"></a>grafico</span>
+<span id="cb10-218"><a href="#cb10-218"></a></span>
+<span id="cb10-219"><a href="#cb10-219"></a><span class="in">```</span></span>
+<span id="cb10-220"><a href="#cb10-220"></a></span>
+<span id="cb10-221"><a href="#cb10-221"></a><span class="fu">## ACTIVOS DE RENTA VARIABLE EN EE.UU</span></span>
+<span id="cb10-222"><a href="#cb10-222"></a></span>
+<span id="cb10-223"><a href="#cb10-223"></a>Este bloque analiza la evolución de los precios de acciones de empresas de consumo y servicios digitales en EE.UU. (Amazon, Netflix y Booking) entre 2022 y 2025, expresados en euros para poder compararlos con activos europeos.</span>
+<span id="cb10-224"><a href="#cb10-224"></a>La conversión de precios a euros permite observar la rentabilidad ajustada por tipo de cambio y facilita la comparación internacional.</span>
+<span id="cb10-225"><a href="#cb10-225"></a>Al igual que en Europa, la variación de estos activos refleja comportamientos de consumo influenciados por la gratificación instantánea: los individuos, enfrentados a limitaciones de ahorro a largo plazo, dirigen su capital hacia bienes y servicios de consumo inmediato.</span>
+<span id="cb10-226"><a href="#cb10-226"></a>La normalización a base 100€ muestra claramente cómo el consumismo, junto con la volatilidad de la divisa, impacta en la rentabilidad relativa de estas empresas, destacando la interacción entre decisiones de consumo, comportamiento financiero y mercados globales. </span>
+<span id="cb10-227"><a href="#cb10-227"></a></span>
+<span id="cb10-230"><a href="#cb10-230"></a><span class="in">```{r}</span></span>
+<span id="cb10-231"><a href="#cb10-231"></a>tickers_eeuu <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"AMZN"</span>, <span class="st">"NFLX"</span>, <span class="st">"BKNG"</span>)</span>
+<span id="cb10-232"><a href="#cb10-232"></a></span>
+<span id="cb10-233"><a href="#cb10-233"></a>divisa <span class="ot">&lt;-</span> <span class="st">"EURUSD=X"</span></span>
+<span id="cb10-234"><a href="#cb10-234"></a>datos_eeuu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eeuu,</span>
+<span id="cb10-235"><a href="#cb10-235"></a>                   <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb10-236"><a href="#cb10-236"></a>                   <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb10-237"><a href="#cb10-237"></a>                   <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb10-238"><a href="#cb10-238"></a>datos_eeuu <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(tickers_eeuu, <span class="at">from =</span> <span class="st">"2022-01-01"</span>, <span class="at">to =</span> <span class="st">"2025-12-26"</span>)</span>
+<span id="cb10-239"><a href="#cb10-239"></a>datos_divisa <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(divisa, <span class="at">from =</span> <span class="st">"2022-01-01"</span>, <span class="at">to =</span> <span class="st">"2025-12-26"</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb10-240"><a href="#cb10-240"></a>  <span class="fu">select</span>(date, <span class="at">tasa_cambio =</span> adjusted)</span>
+<span id="cb10-241"><a href="#cb10-241"></a></span>
+<span id="cb10-242"><a href="#cb10-242"></a>datos_us_euro <span class="ot">&lt;-</span> datos_eeuu <span class="sc">%&gt;%</span></span>
+<span id="cb10-243"><a href="#cb10-243"></a>  <span class="fu">left_join</span>(datos_divisa, <span class="at">by =</span> <span class="st">"date"</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb10-244"><a href="#cb10-244"></a>  <span class="fu">mutate</span>(<span class="at">precio_eur =</span> adjusted <span class="sc">/</span> tasa_cambio)</span>
+<span id="cb10-245"><a href="#cb10-245"></a></span>
+<span id="cb10-246"><a href="#cb10-246"></a>datos_norm_us <span class="ot">&lt;-</span> datos_us_euro <span class="sc">%&gt;%</span></span>
+<span id="cb10-247"><a href="#cb10-247"></a>  <span class="fu">group_by</span>(symbol) <span class="sc">%&gt;%</span></span>
+<span id="cb10-248"><a href="#cb10-248"></a>  <span class="fu">mutate</span>(<span class="at">rentabilidad_100 =</span> (precio_eur <span class="sc">/</span> <span class="fu">first</span>(precio_eur)) <span class="sc">*</span> <span class="dv">100</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb10-249"><a href="#cb10-249"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb10-250"><a href="#cb10-250"></a></span>
+<span id="cb10-251"><a href="#cb10-251"></a></span>
+<span id="cb10-252"><a href="#cb10-252"></a></span>
+<span id="cb10-253"><a href="#cb10-253"></a>grafico_us <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_norm_us, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> rentabilidad_100, <span class="at">color =</span> symbol)) <span class="sc">+</span></span>
+<span id="cb10-254"><a href="#cb10-254"></a>  <span class="fu">geom_line</span>(<span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb10-255"><a href="#cb10-255"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">alpha =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb10-256"><a href="#cb10-256"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"AMZN"</span> <span class="ot">=</span> <span class="st">"#FF9900"</span>, <span class="st">"NFLX"</span> <span class="ot">=</span> <span class="st">"#E50914"</span>, <span class="st">"BKNG"</span> <span class="ot">=</span> <span class="st">"#003580"</span>),</span>
+<span id="cb10-257"><a href="#cb10-257"></a>                     <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Amazon"</span>, <span class="st">"Booking"</span>, <span class="st">"Netflix"</span>)) <span class="sc">+</span></span>
+<span id="cb10-258"><a href="#cb10-258"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb10-259"><a href="#cb10-259"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Rentabilidad del Consumo EE.UU. en Euros (2022-2025)"</span>,</span>
+<span id="cb10-260"><a href="#cb10-260"></a>       <span class="at">subtitle =</span> <span class="st">"Precios convertidos a EUR y normalizados a Base 100"</span>,</span>
+<span id="cb10-261"><a href="#cb10-261"></a>       <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb10-262"><a href="#cb10-262"></a>       <span class="at">y =</span> <span class="st">"Valor de la inversión (€)"</span>,</span>
+<span id="cb10-263"><a href="#cb10-263"></a>       <span class="at">color =</span> <span class="st">"Empresa"</span>) <span class="sc">+</span></span>
+<span id="cb10-264"><a href="#cb10-264"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>))</span>
+<span id="cb10-265"><a href="#cb10-265"></a></span>
+<span id="cb10-266"><a href="#cb10-266"></a>grafico_us</span>
+<span id="cb10-267"><a href="#cb10-267"></a></span>
+<span id="cb10-268"><a href="#cb10-268"></a><span class="in">```</span></span>
+<span id="cb10-269"><a href="#cb10-269"></a></span>
+<span id="cb10-270"><a href="#cb10-270"></a></span>
+<span id="cb10-271"><a href="#cb10-271"></a><span class="al">![](imagenes/zara.jpg)</span>{width="100%"}</span>
+<span id="cb10-272"><a href="#cb10-272"></a></span>
+<span id="cb10-273"><a href="#cb10-273"></a></span>
+<span id="cb10-274"><a href="#cb10-274"></a><span class="fu">###  INDITEX</span></span>
+<span id="cb10-275"><a href="#cb10-275"></a></span>
+<span id="cb10-276"><a href="#cb10-276"></a>Este bloque analiza la evolución del *precio ajustado de las acciones de Inditex* (Zara) entre 2022 y 2025.</span>
+<span id="cb10-277"><a href="#cb10-277"></a>Se observa un incremento notable en el valor de la acción, reflejo de la influencia de las microtendencias y el fenómeno del fast fashion.</span>
+<span id="cb10-278"><a href="#cb10-278"></a>La estrategia de Inditex de adaptar rápidamente su oferta a las tendencias de moda efímeras ha impulsado el consumo frecuente y la rotación rápida de inventario, generando un aumento en la rentabilidad percibida por los inversores.</span>
+<span id="cb10-279"><a href="#cb10-279"></a>Este comportamiento del mercado evidencia cómo la gratificación instantánea y la cultura del consumo acelerado se traduce directamente en el valor bursátil de la empresa, mostrando la relación entre hábitos de consumo contemporáneos y la valoración financiera de la compañía.</span>
+<span id="cb10-280"><a href="#cb10-280"></a></span>
+<span id="cb10-283"><a href="#cb10-283"></a><span class="in">```{r}</span></span>
+<span id="cb10-284"><a href="#cb10-284"></a>ticker_inditex<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="st">"ITX.MC"</span>)</span>
+<span id="cb10-285"><a href="#cb10-285"></a>datos_inditex<span class="ot">&lt;-</span><span class="fu">tq_get</span>(ticker_inditex,</span>
+<span id="cb10-286"><a href="#cb10-286"></a>                      <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb10-287"><a href="#cb10-287"></a>                      <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb10-288"><a href="#cb10-288"></a>                      <span class="at">get =</span> <span class="st">"stock.prices"</span></span>
+<span id="cb10-289"><a href="#cb10-289"></a>)</span>
+<span id="cb10-290"><a href="#cb10-290"></a>datos_inditex</span>
+<span id="cb10-291"><a href="#cb10-291"></a></span>
+<span id="cb10-292"><a href="#cb10-292"></a></span>
+<span id="cb10-293"><a href="#cb10-293"></a></span>
+<span id="cb10-294"><a href="#cb10-294"></a></span>
+<span id="cb10-295"><a href="#cb10-295"></a>ticker_inditex <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITX.MC"</span>)</span>
+<span id="cb10-296"><a href="#cb10-296"></a></span>
+<span id="cb10-297"><a href="#cb10-297"></a></span>
+<span id="cb10-298"><a href="#cb10-298"></a>datos_inditex <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(ticker_inditex,</span>
+<span id="cb10-299"><a href="#cb10-299"></a>                        <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb10-300"><a href="#cb10-300"></a>                        <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb10-301"><a href="#cb10-301"></a>                        <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb10-302"><a href="#cb10-302"></a></span>
+<span id="cb10-303"><a href="#cb10-303"></a>precio_inicio <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(date <span class="sc">==</span> <span class="fu">min</span>(date)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(adjusted)</span>
+<span id="cb10-304"><a href="#cb10-304"></a>fecha_inicio <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(date <span class="sc">==</span> <span class="fu">min</span>(date)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(date)</span>
+<span id="cb10-305"><a href="#cb10-305"></a></span>
+<span id="cb10-306"><a href="#cb10-306"></a>precio_maximo <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(adjusted <span class="sc">==</span> <span class="fu">max</span>(adjusted)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(adjusted)</span>
+<span id="cb10-307"><a href="#cb10-307"></a>fecha_maximo <span class="ot">&lt;-</span> datos_inditex <span class="sc">%&gt;%</span> <span class="fu">filter</span>(adjusted <span class="sc">==</span> <span class="fu">max</span>(adjusted)) <span class="sc">%&gt;%</span> <span class="fu">pull</span>(date)</span>
+<span id="cb10-308"><a href="#cb10-308"></a></span>
+<span id="cb10-309"><a href="#cb10-309"></a></span>
+<span id="cb10-310"><a href="#cb10-310"></a>grafico_inditex <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(datos_inditex, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> adjusted)) <span class="sc">+</span></span>
+<span id="cb10-311"><a href="#cb10-311"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"#A10051"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb10-312"><a href="#cb10-312"></a>  </span>
+<span id="cb10-313"><a href="#cb10-313"></a>  </span>
+<span id="cb10-314"><a href="#cb10-314"></a>  <span class="fu">geom_area</span>(<span class="at">fill =</span> <span class="st">"#A10051"</span>, <span class="at">alpha =</span> <span class="fl">0.2</span>) <span class="sc">+</span> </span>
+<span id="cb10-315"><a href="#cb10-315"></a>  </span>
+<span id="cb10-316"><a href="#cb10-316"></a></span>
+<span id="cb10-317"><a href="#cb10-317"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_inicio, <span class="at">y =</span> precio_inicio), <span class="at">color =</span> <span class="st">"darkgreen"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb10-318"><a href="#cb10-318"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_inicio, <span class="at">y =</span> precio_inicio, </span>
+<span id="cb10-319"><a href="#cb10-319"></a>                <span class="at">label =</span> <span class="fu">paste0</span>(<span class="st">"Inicio: "</span>, <span class="fu">round</span>(precio_inicio, <span class="dv">2</span>), <span class="st">"€"</span>)),</span>
+<span id="cb10-320"><a href="#cb10-320"></a>            <span class="at">vjust =</span> <span class="fl">1.5</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">color =</span> <span class="st">"darkgreen"</span>, <span class="at">fontface =</span> <span class="st">"bold"</span>) <span class="sc">+</span></span>
+<span id="cb10-321"><a href="#cb10-321"></a>  </span>
+<span id="cb10-322"><a href="#cb10-322"></a> </span>
+<span id="cb10-323"><a href="#cb10-323"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_maximo, <span class="at">y =</span> precio_maximo), <span class="at">color =</span> <span class="st">"darkblue"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb10-324"><a href="#cb10-324"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> fecha_maximo, <span class="at">y =</span> precio_maximo, </span>
+<span id="cb10-325"><a href="#cb10-325"></a>                <span class="at">label =</span> <span class="fu">paste0</span>(<span class="st">"Máximo: "</span>, <span class="fu">round</span>(precio_maximo, <span class="dv">2</span>), <span class="st">"€"</span>)),</span>
+<span id="cb10-326"><a href="#cb10-326"></a>            <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.5</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">color =</span> <span class="st">"darkblue"</span>, <span class="at">fontface =</span> <span class="st">"bold"</span>) <span class="sc">+</span></span>
+<span id="cb10-327"><a href="#cb10-327"></a>  </span>
+<span id="cb10-328"><a href="#cb10-328"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb10-329"><a href="#cb10-329"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Evolución del Precio Ajustado de Inditex (2022-2025)"</span>,</span>
+<span id="cb10-330"><a href="#cb10-330"></a>       <span class="at">subtitle =</span> <span class="st">"Reflejo del crecimiento del consumo de moda rápida post-COVID"</span>,</span>
+<span id="cb10-331"><a href="#cb10-331"></a>       <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb10-332"><a href="#cb10-332"></a>       <span class="at">y =</span> <span class="st">"Precio Ajustado en Euros (€)"</span>) <span class="sc">+</span></span>
+<span id="cb10-333"><a href="#cb10-333"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">suffix =</span> <span class="st">"€"</span>, <span class="at">prefix =</span> <span class="st">""</span>)) <span class="sc">+</span></span>
+<span id="cb10-334"><a href="#cb10-334"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">face =</span> <span class="st">"bold"</span>),</span>
+<span id="cb10-335"><a href="#cb10-335"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>))</span>
+<span id="cb10-336"><a href="#cb10-336"></a></span>
+<span id="cb10-337"><a href="#cb10-337"></a></span>
+<span id="cb10-338"><a href="#cb10-338"></a>grafico_inditex</span>
+<span id="cb10-339"><a href="#cb10-339"></a></span>
+<span id="cb10-340"><a href="#cb10-340"></a><span class="in">```</span></span>
+<span id="cb10-341"><a href="#cb10-341"></a></span>
+<span id="cb10-342"><a href="#cb10-342"></a></span>
+<span id="cb10-343"><a href="#cb10-343"></a><span class="fu"># OTROS ACTIVOS </span></span>
+<span id="cb10-344"><a href="#cb10-344"></a></span>
+<span id="cb10-345"><a href="#cb10-345"></a><span class="fu">## KLARNA (INSTRUMENTO FINANCIERO "FINTECH")</span></span>
+<span id="cb10-346"><a href="#cb10-346"></a></span>
+<span id="cb10-347"><a href="#cb10-347"></a>Este bloque analiza la evolución de Klarna como ejemplo de cómo el aumento del consumismo contemporáneo ha impulsado la aparición y expansión de fintechs especializadas en facilitar el gasto inmediato, incluso en contextos de incertidumbre económica.</span>
+<span id="cb10-348"><a href="#cb10-348"></a></span>
+<span id="cb10-349"><a href="#cb10-349"></a>En primer lugar, se descargan y visualizan los precios de cierre de la acción de Klarna tras su salida a bolsa (IPO), permitiendo observar la reacción del mercado ante un modelo de negocio basado en el *Buy Now, Pay Later (BNPL)*. La cotización refleja más expectativas de crecimiento ligadas a la demanda de consumo que una consolidación financiera tradicional.</span>
+<span id="cb10-350"><a href="#cb10-350"></a></span>
+<span id="cb10-351"><a href="#cb10-351"></a>En segundo lugar, se presenta la evolución del resultado neto de la empresa (net income) entre 2022 y 2025. El gráfico de barras muestra una trayectoria marcada por pérdidas recurrentes, con un breve retorno a beneficios, lo que evidencia que la valoración de Klarna no se apoya en su rentabilidad actual, sino en su capacidad para canalizar y monetizar el deseo de consumo inmediato.</span>
+<span id="cb10-352"><a href="#cb10-352"></a></span>
+<span id="cb10-353"><a href="#cb10-353"></a>Este caso ejemplifica la transición desde un sistema centrado en el ahorro hacia uno orientado a la financiación del consumo como motor económico, donde la innovación financiera acompaña —y amplifica— los patrones de gratificación instantánea. </span>
+<span id="cb10-354"><a href="#cb10-354"></a></span>
+<span id="cb10-357"><a href="#cb10-357"></a><span class="in">```{r}</span></span>
+<span id="cb10-358"><a href="#cb10-358"></a><span class="fu">getSymbols</span>(<span class="st">"KLAR"</span>, <span class="at">src =</span> <span class="st">"yahoo"</span>, <span class="at">from =</span> <span class="st">"2025-09-10"</span>)  <span class="co"># fecha de IPO</span></span>
+<span id="cb10-359"><a href="#cb10-359"></a></span>
+<span id="cb10-360"><a href="#cb10-360"></a><span class="co"># Ver los primeros datos</span></span>
+<span id="cb10-361"><a href="#cb10-361"></a><span class="fu">head</span>(KLAR) </span>
+<span id="cb10-362"><a href="#cb10-362"></a></span>
+<span id="cb10-363"><a href="#cb10-363"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb10-364"><a href="#cb10-364"></a></span>
+<span id="cb10-365"><a href="#cb10-365"></a><span class="co"># Convertir a data.frame para ggplot</span></span>
+<span id="cb10-366"><a href="#cb10-366"></a>klarna_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb10-367"><a href="#cb10-367"></a>  <span class="at">date =</span> <span class="fu">index</span>(KLAR),</span>
+<span id="cb10-368"><a href="#cb10-368"></a>  <span class="at">close =</span> <span class="fu">as.numeric</span>(<span class="fu">Cl</span>(KLAR))</span>
+<span id="cb10-369"><a href="#cb10-369"></a>)</span>
+<span id="cb10-370"><a href="#cb10-370"></a></span>
+<span id="cb10-371"><a href="#cb10-371"></a></span>
+<span id="cb10-372"><a href="#cb10-372"></a>klarna_grafico<span class="ot">&lt;-</span><span class="fu">ggplot</span>(klarna_df, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> close)) <span class="sc">+</span></span>
+<span id="cb10-373"><a href="#cb10-373"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"pink"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb10-374"><a href="#cb10-374"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Precio de la acción KLAR (Klarna) post-IPO"</span>, <span class="at">x =</span><span class="st">"Evolución Temporal"</span> , </span>
+<span id="cb10-375"><a href="#cb10-375"></a>       <span class="at">y =</span> <span class="st">"Precio cierre ($)"</span>) <span class="sc">+</span></span>
+<span id="cb10-376"><a href="#cb10-376"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb10-377"><a href="#cb10-377"></a></span>
+<span id="cb10-378"><a href="#cb10-378"></a>klarna_grafico</span>
+<span id="cb10-379"><a href="#cb10-379"></a></span>
+<span id="cb10-380"><a href="#cb10-380"></a><span class="co">#klarna beneficios en millones de euros</span></span>
+<span id="cb10-381"><a href="#cb10-381"></a>klarna_netincome <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb10-382"><a href="#cb10-382"></a>  <span class="at">year =</span> <span class="fu">c</span>(<span class="dv">2022</span>, <span class="dv">2023</span>, <span class="dv">2024</span>, <span class="dv">2025</span>),</span>
+<span id="cb10-383"><a href="#cb10-383"></a>  <span class="at">net_income_musd =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">1038</span>, <span class="sc">-</span><span class="dv">249</span>, <span class="dv">3</span>, <span class="sc">-</span><span class="dv">224</span>)</span>
+<span id="cb10-384"><a href="#cb10-384"></a>)</span>
+<span id="cb10-385"><a href="#cb10-385"></a></span>
+<span id="cb10-386"><a href="#cb10-386"></a>klarna_netincome</span>
+<span id="cb10-387"><a href="#cb10-387"></a><span class="co">#GRAFICO BARRAS </span></span>
+<span id="cb10-388"><a href="#cb10-388"></a></span>
+<span id="cb10-389"><a href="#cb10-389"></a>graficoKlarna<span class="ot">&lt;-</span><span class="fu">ggplot</span>(klarna_netincome, </span>
+<span id="cb10-390"><a href="#cb10-390"></a>       <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">factor</span>(year), </span>
+<span id="cb10-391"><a href="#cb10-391"></a>           <span class="at">y =</span> net_income_musd, </span>
+<span id="cb10-392"><a href="#cb10-392"></a>           <span class="at">fill =</span> net_income_musd <span class="sc">&gt;</span> <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb10-393"><a href="#cb10-393"></a>  <span class="fu">geom_col</span>() <span class="sc">+</span></span>
+<span id="cb10-394"><a href="#cb10-394"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>) <span class="sc">+</span></span>
+<span id="cb10-395"><a href="#cb10-395"></a>  <span class="fu">scale_fill_manual</span>(</span>
+<span id="cb10-396"><a href="#cb10-396"></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"TRUE"</span> <span class="ot">=</span> <span class="st">"green"</span>, <span class="st">"FALSE"</span> <span class="ot">=</span> <span class="st">"red"</span>),</span>
+<span id="cb10-397"><a href="#cb10-397"></a>    <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Pérdida"</span>, <span class="st">"Beneficio"</span>),</span>
+<span id="cb10-398"><a href="#cb10-398"></a>    <span class="at">name =</span> <span class="st">"Resultado"</span></span>
+<span id="cb10-399"><a href="#cb10-399"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-400"><a href="#cb10-400"></a>  <span class="fu">labs</span>(</span>
+<span id="cb10-401"><a href="#cb10-401"></a>    <span class="at">title =</span> <span class="st">"Net Income de Klarna"</span>,</span>
+<span id="cb10-402"><a href="#cb10-402"></a>    <span class="at">subtitle =</span> <span class="st">"2022–2025 (2025 = TTM)"</span>,</span>
+<span id="cb10-403"><a href="#cb10-403"></a>    <span class="at">x =</span> <span class="st">"Año"</span>,</span>
+<span id="cb10-404"><a href="#cb10-404"></a>    <span class="at">y =</span> <span class="st">"Net Income (millones USD)"</span></span>
+<span id="cb10-405"><a href="#cb10-405"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-406"><a href="#cb10-406"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb10-407"><a href="#cb10-407"></a></span>
+<span id="cb10-408"><a href="#cb10-408"></a>graficoKlarna</span>
+<span id="cb10-409"><a href="#cb10-409"></a></span>
+<span id="cb10-410"><a href="#cb10-410"></a><span class="in">```</span></span>
+<span id="cb10-411"><a href="#cb10-411"></a></span>
+<span id="cb10-412"><a href="#cb10-412"></a></span>
+<span id="cb10-413"><a href="#cb10-413"></a><span class="al">![](imagenes/klarna.png)</span>{width="100%"}</span>
+<span id="cb10-414"><a href="#cb10-414"></a></span>
+<span id="cb10-415"><a href="#cb10-415"></a></span>
+<span id="cb10-416"><a href="#cb10-416"></a><span class="fu">## POPMART </span></span>
+<span id="cb10-417"><a href="#cb10-417"></a>Este bloque analiza la evolución bursátil de *Pop Mart (9992.HK)*, una empresa cuya revalorización no puede entenderse únicamente desde variables financieras tradicionales, sino desde la transformación del consumo en un mecanismo emocional en contextos de incertidumbre económica y social.</span>
+<span id="cb10-418"><a href="#cb10-418"></a></span>
+<span id="cb10-419"><a href="#cb10-419"></a>El código descarga los precios históricos de la acción desde finales de 2022 y construye una visualización de su precio de cierre a lo largo del tiempo, permitiendo observar cómo la compañía experimenta fases de recuperación tras periodos de corrección. Este comportamiento coincide con el relanzamiento de sus líneas de producto más icónicas, especialmente los Labubu, figuras coleccionables que han reactivado la demanda y el interés del mercado.</span>
+<span id="cb10-420"><a href="#cb10-420"></a></span>
+<span id="cb10-421"><a href="#cb10-421"></a>En conjunto, Pop Mart ejemplifica cómo las empresas que entienden el consumismo como respuesta psicológica a la incertidumbre logran sostener su modelo de negocio y recuperar valor en bolsa, incluso en un contexto macroeconómico adverso.</span>
+<span id="cb10-422"><a href="#cb10-422"></a></span>
+<span id="cb10-425"><a href="#cb10-425"></a><span class="in">```{r}</span></span>
+<span id="cb10-426"><a href="#cb10-426"></a><span class="fu">getSymbols</span>(<span class="st">"9992.HK"</span>, <span class="at">src =</span> <span class="st">"yahoo"</span>, <span class="at">from =</span> <span class="st">"2022-12-11"</span>, <span class="at">to =</span> <span class="fu">Sys.Date</span>())</span>
+<span id="cb10-427"><a href="#cb10-427"></a></span>
+<span id="cb10-428"><a href="#cb10-428"></a><span class="fu">head</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>)</span>
+<span id="cb10-429"><a href="#cb10-429"></a></span>
+<span id="cb10-430"><a href="#cb10-430"></a>popmart_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb10-431"><a href="#cb10-431"></a>  <span class="at">date =</span> <span class="fu">index</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>),</span>
+<span id="cb10-432"><a href="#cb10-432"></a>  <span class="at">close =</span> <span class="fu">as.numeric</span>(<span class="fu">Cl</span>(<span class="st">`</span><span class="at">9992.HK</span><span class="st">`</span>))</span>
+<span id="cb10-433"><a href="#cb10-433"></a>)</span>
+<span id="cb10-434"><a href="#cb10-434"></a></span>
+<span id="cb10-435"><a href="#cb10-435"></a><span class="fu">head</span>(popmart_df)</span>
+<span id="cb10-436"><a href="#cb10-436"></a></span>
+<span id="cb10-437"><a href="#cb10-437"></a>grafico_popmart<span class="ot">&lt;-</span><span class="fu">ggplot</span>(popmart_df, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> close)) <span class="sc">+</span></span>
+<span id="cb10-438"><a href="#cb10-438"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"purple"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb10-439"><a href="#cb10-439"></a>  <span class="fu">labs</span>(</span>
+<span id="cb10-440"><a href="#cb10-440"></a>    <span class="at">title =</span> <span class="st">"Evolución del precio de la acción de Pop Mart (9992.HK)"</span>,</span>
+<span id="cb10-441"><a href="#cb10-441"></a>    <span class="at">subtitle =</span> <span class="st">"Desde salida a bolsa (diciembre 2020) hasta hoy"</span>,</span>
+<span id="cb10-442"><a href="#cb10-442"></a>    <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb10-443"><a href="#cb10-443"></a>    <span class="at">y =</span> <span class="st">"Precio de cierre (HKD)"</span></span>
+<span id="cb10-444"><a href="#cb10-444"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-445"><a href="#cb10-445"></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb10-446"><a href="#cb10-446"></a></span>
+<span id="cb10-447"><a href="#cb10-447"></a>grafico_popmart</span>
+<span id="cb10-448"><a href="#cb10-448"></a><span class="in">```</span></span>
+<span id="cb10-449"><a href="#cb10-449"></a></span>
+<span id="cb10-450"><a href="#cb10-450"></a><span class="al">![](imagenes/popmart.jpg)</span>{width="100%"}</span>
+<span id="cb10-451"><a href="#cb10-451"></a></span>
+<span id="cb10-452"><a href="#cb10-452"></a></span>
+<span id="cb10-453"><a href="#cb10-453"></a><span class="fu">## PRECIO DEL ORO TRADUCIDO COMO ESTABILIDAD</span></span>
+<span id="cb10-454"><a href="#cb10-454"></a></span>
+<span id="cb10-455"><a href="#cb10-455"></a>Este bloque analiza la evolución del precio del oro entre 2022 y 2025 utilizando contratos de futuros (GC=F), un activo históricamente considerado refugio de valor en contextos de elevada incertidumbre económica, inflación persistente y tensiones geopolíticas.</span>
+<span id="cb10-456"><a href="#cb10-456"></a></span>
+<span id="cb10-457"><a href="#cb10-457"></a>El código descarga los precios ajustados del oro y construye una visualización temporal que permite observar una tendencia alcista sostenida, reforzada por episodios de alta volatilidad. A diferencia de los activos vinculados al consumo —como acciones de moda, plataformas digitales o fintechs— el oro no ofrece gratificación inmediata ni promesas de crecimiento narrativo: su atractivo reside precisamente en su estabilidad y preservación del poder adquisitivo.</span>
+<span id="cb10-458"><a href="#cb10-458"></a></span>
+<span id="cb10-459"><a href="#cb10-459"></a>El aumento de su precio refleja un cambio de comportamiento del inversor: cuando el horizonte a largo plazo se percibe como frágil y las monedas pierden credibilidad frente a la inflación, el capital se desplaza hacia activos tangibles y escasos. El oro actúa así como una respuesta defensiva, no emocional, ante un entorno donde el riesgo sistémico se normaliza.</span>
+<span id="cb10-460"><a href="#cb10-460"></a></span>
+<span id="cb10-461"><a href="#cb10-461"></a>Este fenómeno contrasta directamente con el consumismo analizado en secciones anteriores. Mientras *el gasto en bienes de gratificación instantánea responde a la incertidumbre* desde lo psicológico, *el oro canaliza esa misma incertidumbre desde una lógica de protección patrimonial*. Ambos comportamientos coexisten y son síntomas del mismo contexto: inestabilidad estructural y pérdida de confianza en el futuro.</span>
+<span id="cb10-462"><a href="#cb10-462"></a></span>
+<span id="cb10-463"><a href="#cb10-463"></a>En conjunto, la revalorización del oro entre 2022 y 2025 confirma su papel como termómetro del miedo económico y como ancla de estabilidad en un sistema donde los activos financieros y el consumo se vuelven cada vez más volátiles.</span>
+<span id="cb10-464"><a href="#cb10-464"></a></span>
+<span id="cb10-465"><a href="#cb10-465"></a></span>
+<span id="cb10-468"><a href="#cb10-468"></a><span class="in">```{r}</span></span>
+<span id="cb10-469"><a href="#cb10-469"></a><span class="co">#ORO Y ESTABILIDAD contratos a futuro----</span></span>
+<span id="cb10-470"><a href="#cb10-470"></a>oro_datos <span class="ot">&lt;-</span> <span class="fu">tq_get</span>(<span class="st">"GC=F"</span>,</span>
+<span id="cb10-471"><a href="#cb10-471"></a>                    <span class="at">from =</span> <span class="st">"2022-01-01"</span>,</span>
+<span id="cb10-472"><a href="#cb10-472"></a>                    <span class="at">to =</span> <span class="st">"2025-12-26"</span>,</span>
+<span id="cb10-473"><a href="#cb10-473"></a>                    <span class="at">get =</span> <span class="st">"stock.prices"</span>)</span>
+<span id="cb10-474"><a href="#cb10-474"></a></span>
+<span id="cb10-475"><a href="#cb10-475"></a>grafico_oro <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(oro_datos, <span class="fu">aes</span>(<span class="at">x =</span> date, <span class="at">y =</span> adjusted)) <span class="sc">+</span></span>
+<span id="cb10-476"><a href="#cb10-476"></a>  <span class="fu">geom_line</span>(<span class="at">color =</span> <span class="st">"#D4AF37"</span>, <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span> </span>
+<span id="cb10-477"><a href="#cb10-477"></a>  <span class="fu">geom_area</span>(<span class="at">fill =</span> <span class="st">"#D4AF37"</span>, <span class="at">alpha =</span> <span class="fl">0.1</span>) <span class="sc">+</span></span>
+<span id="cb10-478"><a href="#cb10-478"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb10-479"><a href="#cb10-479"></a>  <span class="fu">labs</span>(</span>
+<span id="cb10-480"><a href="#cb10-480"></a>    <span class="at">title =</span> <span class="st">"Evolución del Precio del Oro (2022-2025)"</span>,</span>
+<span id="cb10-481"><a href="#cb10-481"></a>    <span class="at">subtitle =</span> <span class="st">"Activo refugio ante la inflación y la inestabilidad geopolítica"</span>,</span>
+<span id="cb10-482"><a href="#cb10-482"></a>    <span class="at">x =</span> <span class="st">"Fecha"</span>,</span>
+<span id="cb10-483"><a href="#cb10-483"></a>    <span class="at">y =</span> <span class="st">"Precio (USD por onza )"</span></span>
+<span id="cb10-484"><a href="#cb10-484"></a>  ) <span class="sc">+</span></span>
+<span id="cb10-485"><a href="#cb10-485"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">dollar_format</span>(<span class="at">prefix =</span> <span class="st">"$"</span>))</span>
+<span id="cb10-486"><a href="#cb10-486"></a></span>
+<span id="cb10-487"><a href="#cb10-487"></a>grafico_oro</span>
+<span id="cb10-488"><a href="#cb10-488"></a><span class="in">```</span></span>
+<span id="cb10-489"><a href="#cb10-489"></a></span>
+<span id="cb10-490"><a href="#cb10-490"></a></span>
+<span id="cb10-491"><a href="#cb10-491"></a>En un contexto global cada vez más marcado por la incertidumbre, *los mercados financieros reflejan no solo variables económicas tradicionales*, sino también el estado emocional y las expectativas de la sociedad. La reciente escalada de tensión geopolítica protagonizada por *Estados Unidos y Venezuela* —un país con enormes reservas de petróleo— ha vuelto a poner de manifiesto *hasta qué punto los acontecimientos políticos pueden alterar el equilibrio económico mundial*. La reacción de los mercados ante este tipo de sucesos suele traducirse en volatilidad en las divisas, ajustes en los precios de la energía y una revalorización de activos considerados refugio, como el oro.</span>
+<span id="cb10-492"><a href="#cb10-492"></a></span>
+<span id="cb10-493"><a href="#cb10-493"></a>Con este meme de Maduro (Presi o expresi de Venezuela) termino.</span>
+<span id="cb10-494"><a href="#cb10-494"></a></span>
+<span id="cb10-495"><a href="#cb10-495"></a><span class="al">![](imagenes/mememaduro.jpg)</span>{width="100%"}</span>
+<span id="cb10-496"><a href="#cb10-496"></a></span>
+<span id="cb10-497"><a href="#cb10-497"></a></span>
+<span id="cb10-498"><a href="#cb10-498"></a></span>
+</code><button title="Copiar al portapapeles" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
+</div></div></div></div></div>
+</div> <!-- /content -->
+<footer class="footer"><div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2025 Rayan Akhnati Tafar</p>
+</div>   
+    <div class="nav-footer-center">
+<p>Hecho con <a href="https://quarto.org">Quarto</a></p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+<li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/rayanakhnati2">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:rakhta@alumni.uv.es">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+</div>
+  </div>
+</footer>
+
+
+</body></html>
